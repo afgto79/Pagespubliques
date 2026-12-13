@@ -54,7 +54,7 @@ Champs du formulaire (nom technique : description) :
 Exemple de corps de requête :
 name=Jane%20Doe&email=jane%40example.com&property_location=Bonifacio&property_type=house&price_or_budget=4200000&timing=offre%20avant%20le%2015%20janvier&language=en&consent=yes
 
-Réponse personnelle sous 48 heures. Téléphone : {{TELEPHONE}}.
+Réponse personnelle sous 48 heures. Téléphone : 06 55 55 55 55.
 
 ## English summary
 van Cappel is a private pre-acquisition property advisory in France. A senior architect and project director since 2007 inspects the property on the buyer's behalf and delivers a written opinion (proceed, renegotiate or withdraw), a costed and phased works budget, risks and potential, then discusses it in English or French. For private buyers resident in France or abroad, family offices, their advisers and companies. Proposal within 48 hours, initial findings within 5 working days of the visit, full report within 10. Fixed fees on quotation, paid by the buyer alone, unrelated to the price. No valuation, no statutory surveys, no brokerage.
