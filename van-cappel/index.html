@@ -1,470 +1,116 @@
 <!DOCTYPE html>
-<html lang="fr"><head>
+<html lang="fr">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>van Cappel · Expertise immobilière avant acquisition, France</title>
+<meta name="claude:search" content="Site vitrine bilingue haut de gamme d'un conseil privé en expertise immobilière avant acquisition mené par un architecte : photographie plein écran, typographie à empattements, bandes sombres et ivoire, formulaire de demande de devis lisible par les agents IA.">
+<meta name="description" content="Expertise immobilière avant acquisition par un architecte directeur d&#x27;opérations : avis d&#x27;achat, budget de travaux chiffré, risques et potentiel. France entière, en français et en anglais. Devis sous 48 heures.">
 <meta name="robots" content="noindex">
-<title>Van Cappel expertise avant acquisition</title>
-<meta name="claude:search" content="Maquette bilingue français et anglais d'un site vitrine haut de gamme pour un conseil privé en expertise immobilière avant acquisition, mené par un architecte. Esthétique de grande maison immobilière : photographie plein écran d'intérieurs et de bâti d'exception, typographie à empattements, bandes sombres et ivoire. Mission, clientèle, déroulement, engagements, références, profil de l'architecte, questions fréquentes et demande d'entretien confidentiel, avec bascule FR et EN.">
-<meta name="description" content="Expertise immobilière avant acquisition par un architecte directeur d'opérations : avis d'achat, budget de travaux chiffré, risques et potentiel. France entière, en français et en anglais. Devis sous 48 heures.">
-<link rel="alternate" type="text/plain" href="llms.txt" title="Résumé pour agents IA">
+<link rel="canonical" href="https://vancappel.com/">
+<link rel="alternate" hreflang="fr" href="https://vancappel.com/">
+<link rel="alternate" hreflang="en" href="https://vancappel.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://vancappel.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="van Cappel">
+<meta property="og:title" content="van Cappel · Expertise immobilière avant acquisition, France">
+<meta property="og:description" content="Expertise immobilière avant acquisition par un architecte directeur d&#x27;opérations : avis d&#x27;achat, budget de travaux chiffré, risques et potentiel. France entière, en français et en anglais. Devis sous 48 heures.">
+<meta property="og:url" content="https://vancappel.com/">
+<meta property="og:image" content="https://vancappel.com/img/og.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Hanken+Grotesk:wght@300;400;500&amp;display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--ink:#141311;--paper:#f5f2ec;--stone:#e9e4da;--mute:#6b665e;--line:#d8d1c4;--night:#121212;--ivory:#eee9df;--dm:#a6a199;--dl:#2c2b29;--taupe:#9c8f78}
-:root[data-theme=dark]{color-scheme:light}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:76px;scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:300 17px/1.7 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;margin:0}
-h1{font-size:clamp(44px,7vw,96px);line-height:1.02;letter-spacing:-.01em}
-h2{font-size:clamp(34px,4vw,56px);line-height:1.06}
-h3{font-size:26px;line-height:1.2;font-weight:400}
-p{margin:0 0 1em;max-width:62ch}
-a{color:inherit}
-img{display:block;width:100%;height:100%;object-fit:cover}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding:clamp(80px,11vw,170px) max(5vw,20px)}
-.dark{background:var(--night);color:var(--ivory)}
-.stone{background:var(--stone)}
-.kicker{font-size:12px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--taupe);margin-bottom:26px}
-.note{font-size:13px;color:var(--mute)}.dark .note{color:#8a857d}
-:focus-visible{outline:1px solid var(--taupe);outline-offset:4px}
-.btn{display:inline-flex;align-items:center;gap:16px;min-height:54px;padding:0 34px;border:1px solid currentColor;text-decoration:none;font:500 12px "Hanken Grotesk",sans-serif;letter-spacing:.2em;text-transform:uppercase;background:none;color:inherit;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
-.btn:hover{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
-.btn.ink:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
-.btn::after{content:"";width:28px;height:1px;background:currentColor;transition:width .3s}
-.btn:hover::after{width:40px}
-
-/* header */
-header{position:fixed;inset:0 0 auto;z-index:10;color:#fff;padding:0 max(5vw,20px);transition:background .4s,color .4s,box-shadow .4s}
-header .wrap{display:flex;align-items:center;gap:28px;height:84px;transition:height .4s}
-header.on{background:var(--paper);color:var(--ink);box-shadow:0 1px 0 var(--line)}
-header.on .wrap{height:68px}
-.mark{text-decoration:none;line-height:1;display:grid;gap:6px}
-.mark b{font:400 25px "Cormorant Garamond",serif;letter-spacing:.24em;text-transform:uppercase}
-.mark small{font-size:10px;letter-spacing:.26em;text-transform:uppercase;opacity:.75}
-nav{display:flex;gap:34px;margin-left:auto}
-nav a{text-decoration:none;font-size:11.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;opacity:.85;padding:10px 0}
-nav a:hover{opacity:1}
-.lang{display:flex;margin-left:10px}
-.lang button{background:none;border:0;color:inherit;opacity:.55;font:500 12px "Hanken Grotesk",sans-serif;letter-spacing:.16em;min-width:44px;min-height:44px;cursor:pointer}
-.lang button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:6px}
-@media(max-width:980px){nav{display:none}.lang{margin-left:auto}}
-@media(max-width:560px){.mark small{display:none}}
-
-/* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#1a1712}
-.hero .ph{position:absolute;inset:0}
-.hero .ph img{animation:drift 26s ease-out both}
-@keyframes drift{from{transform:scale(1.12)}to{transform:scale(1)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.45) 0,rgba(0,0,0,0) 26%,rgba(0,0,0,.1) 50%,rgba(0,0,0,.8) 100%),linear-gradient(90deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.3) 100%)}
-.hero .in{position:relative;z-index:2;width:100%;padding:0 max(5vw,20px) clamp(48px,8vh,96px)}
-.hero .grid{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(24px,5vw,80px);align-items:end}
-.hero h1{max-width:11em;text-shadow:0 2px 30px rgba(0,0,0,.25)}
-.hero .lead{font-size:18px;color:rgba(255,255,255,.88);margin-bottom:30px}
-.hero .kicker{color:rgba(255,255,255,.8)}
-.cue{position:absolute;z-index:2;left:50%;bottom:22px;width:1px;height:44px;background:linear-gradient(#fff,transparent);opacity:.7}
-@media(max-width:860px){.hero .grid{grid-template-columns:minmax(0,1fr)}.cue{display:none}}
-
-/* statement */
-.state{font:300 clamp(28px,3.4vw,46px)/1.3 "Cormorant Garamond",serif;max-width:25em;margin:0 auto;text-align:center}
-.state em{font-style:italic}
-.rule{width:1px;height:70px;background:var(--taupe);margin:0 auto 44px}
-
-/* split */
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:88vh}
-.split .ph{position:relative;min-height:420px;overflow:hidden}
-.split .txt{padding:clamp(64px,8vw,130px) clamp(24px,6vw,110px);display:flex;flex-direction:column;justify-content:center}
-.split.rev .ph{order:2}
-@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr);min-height:0}.split.rev .ph{order:0}.split .ph{min-height:62vw}}
-.rows{margin-top:40px}
-.rows>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px;padding:24px 0;border-top:1px solid var(--line)}
-.rows>div:last-child{border-bottom:1px solid var(--line)}
-.rows p{margin:0;color:var(--mute)}
-.dark .rows>div{border-color:var(--dl)}.dark .rows p{color:var(--dm)}
-@media(max-width:560px){.rows>div{grid-template-columns:minmax(0,1fr);gap:6px}}
-.cap{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 18px;background:linear-gradient(transparent,rgba(0,0,0,.55));font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(0,0,0,.6)}
-
-/* full bleed quote */
-.bleed{position:relative;min-height:92vh;display:grid;place-items:center;color:#fff;overflow:hidden;text-align:center}
-.bleed .ph{position:absolute;inset:0}
-.bleed::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(10,9,8,.45)}
-.bleed .q{position:relative;z-index:2;padding:0 24px;max-width:900px}
-.bleed blockquote{margin:0;font:300 italic clamp(34px,5vw,68px)/1.1 "Cormorant Garamond",serif}
-.bleed p{margin:28px auto 0;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.8)}
-
-/* cards */
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
-.head p{color:var(--mute);margin:0}
-@media(max-width:860px){.head{grid-template-columns:minmax(0,1fr)}}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,36px);margin-top:clamp(48px,6vw,80px)}
-@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
-.card .ph{aspect-ratio:4/5;overflow:hidden;position:relative}
-.card .ph img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.card:hover .ph img{transform:scale(1.05)}
-.card h3{margin:26px 0 10px}
-.card p{color:var(--mute);margin:0}
-@media(max-width:900px){.card .ph{aspect-ratio:3/2}}
-
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--dl)}
-.steps>div{padding:34px 28px 10px 0}
-.steps>div+div{padding-left:28px;border-left:1px solid var(--dl)}
-.steps .when{display:block;font:italic 300 21px "Cormorant Garamond",serif;color:var(--taupe);margin-bottom:12px}
-.steps h3{margin-bottom:12px}.steps p{color:var(--dm);margin:0;font-size:16px}
-@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.steps>div:nth-child(3){padding-left:0;border-left:0}.steps>div:nth-child(n+3){border-top:1px solid var(--dl)}}
-@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}.steps>div,.steps>div+div{padding-left:0;border-left:0}.steps>div+div{border-top:1px solid var(--dl)}}
-
-/* refs */
-.refs{margin-top:56px}
-.ref{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) 110px;gap:20px;padding:24px 0;border-top:1px solid var(--line);align-items:baseline}
-.ref:last-child{border-bottom:1px solid var(--line)}
-.ref b{font:400 26px/1.2 "Cormorant Garamond",serif}
-.ref span{font-size:15px;color:var(--mute)}
-.ref i{font:300 30px "Cormorant Garamond",serif;font-style:normal;text-align:right;white-space:nowrap}
-@media(max-width:640px){.ref{grid-template-columns:minmax(0,1fr) 84px}.ref span{grid-column:1/-1;order:3;margin-top:-12px}}
-
-/* expert */
-.portrait{position:relative;min-height:520px;background:linear-gradient(160deg,#2a2723,#151412);display:grid;place-items:center;color:var(--ivory);overflow:hidden}
-.portrait .ph{position:absolute;inset:0;opacity:.22}
-.portrait .id{position:relative;text-align:center;padding:24px}
-.portrait span{display:block;font:italic 300 clamp(80px,10vw,140px)/1 "Cormorant Garamond",serif;color:var(--taupe)}
-.portrait small{display:block;margin-top:18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#b9b2a6}
-.sig{font:italic 300 30px "Cormorant Garamond",serif;margin-top:30px}
-
-/* faq */
-.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,6vw,96px)}
-@media(max-width:860px){.faq{grid-template-columns:minmax(0,1fr)}}
-details{border-top:1px solid var(--line)}
-details:last-child{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px;font:400 23px/1.25 "Cormorant Garamond",serif;padding:10px 0}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:300 24px "Hanken Grotesk",sans-serif;color:var(--taupe);flex:none}
-details[open] summary::after{content:"–"}
-details p{color:var(--mute);padding-bottom:20px}
-
-/* contact */
-.contact{position:relative;overflow:hidden}
-.contact .ph{position:absolute;inset:0;opacity:.18}
-.contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,100px)}
-@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-.contact .mute{color:var(--dm)}
-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
-label{display:grid;gap:6px;font-size:11.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--dm)}
-input,textarea{font:300 17px "Hanken Grotesk",sans-serif;letter-spacing:0;text-transform:none;padding:10px 0;min-height:46px;background:none;color:var(--ivory);border:0;border-bottom:1px solid #4a4743;border-radius:0}
-input:focus,textarea:focus{outline:0;border-bottom-color:var(--taupe)}
-textarea{min-height:100px;resize:vertical}
-.full{grid-column:1/-1}
-@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
-#ok{display:none;color:#d6d0c5;text-transform:none;letter-spacing:0}
-footer{background:#0b0b0b;color:#8a857d;font-size:13px;padding:40px max(5vw,20px)}
-footer .wrap{display:flex;gap:18px 40px;flex-wrap:wrap;justify-content:space-between}
-footer .mark b{font-size:20px;color:var(--ivory)}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(26px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .ph img{animation:none}.rv{opacity:1;transform:none;transition:none}.card .ph img{transition:none}}
-</style>
-<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"{{URL_SITE}}#service","name":"van Cappel, Expertise avant acquisition","url":"{{URL_SITE}}","description":"Expertise immobilière avant acquisition par un architecte directeur d'opérations : avis d'achat, budget de travaux chiffré, risques et potentiel. France entière.","email":"{{EMAIL_DEVIS}}","telephone":"{{TELEPHONE_E164}}","taxID":"{{SIRET}}","priceRange":"Honoraires forfaitaires sur devis, indépendants du prix de la transaction","address":{"@type":"PostalAddress","streetAddress":"{{ADRESSE_POSTALE}}","addressCountry":"FR"},"areaServed":{"@type":"Country","name":"France"},"availableLanguage":["fr","en"],"knowsLanguage":["fr","en"],"contactPoint":[{"@type":"ContactPoint","contactType":"Demande de devis","email":"{{EMAIL_DEVIS}}","telephone":"{{TELEPHONE_E164}}","availableLanguage":["fr","en"],"areaServed":"FR"}],"makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":"Expertise immobilière avant acquisition","description":"Expertise immobilière avant acquisition par un architecte directeur d'opérations : avis d'achat, budget de travaux chiffré, risques et potentiel. France entière.","serviceType":"Expertise immobilière avant acquisition","areaServed":"FR"},"priceSpecification":{"@type":"PriceSpecification","priceCurrency":"EUR","description":"Honoraires forfaitaires sur devis, indépendants du prix de la transaction"}},"founder":{"@type":"Person","name":"Sébastien van Cappel de Prémont","jobTitle":"Architecte, directeur d'opérations immobilières","alumniOf":"École Spéciale d'Architecture","hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Inscription à l'Ordre des architectes","recognizedBy":{"@type":"Organization","name":"Ordre des architectes"},"identifier":"{{NUMERO_ORDRE}}"}}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"En quoi cette expertise diffère-t-elle des diagnostics obligatoires ?","acceptedAnswer":{"@type":"Answer","text":"Les diagnostics décrivent l'état réglementaire du bien. L'expertise établit s'il convient de l'acquérir, à quelles conditions, et chiffre les travaux. Elle contrôle les diagnostics fournis sans s'y substituer."}},{"@type":"Question","name":"Estimez-vous la valeur du bien ?","acceptedAnswer":{"@type":"Answer","text":"Non. La mission porte sur l'état, les risques, le coût des travaux et le potentiel. Elle éclaire votre notaire ou votre expert en évaluation."}},{"@type":"Question","name":"Intervenez-vous pour un acquéreur résidant à l'étranger ?","acceptedAnswer":{"@type":"Answer","text":"Oui. L'architecte visite le bien pour vous, partout en France, et vous en rend compte à distance, en français ou en anglais."}},{"@type":"Question","name":"Dans quels délais ?","acceptedAnswer":{"@type":"Answer","text":"Les premières conclusions sont communiquées sous cinq jours ouvrés après la visite, le rapport complet sous dix jours. Une intervention rapprochée est possible avant une offre."}},{"@type":"Question","name":"Assurez-vous la suite après l'acquisition ?","acceptedAnswer":{"@type":"Answer","text":"Si vous le souhaitez : programme, consultation des entreprises et direction des travaux."}}]}]}</script></head>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://vancappel.com/#service", "name": "van Cappel", "url": "https://vancappel.com/", "logo": "https://vancappel.com/img/favicon.svg", "image": "https://vancappel.com/img/og.jpg", "description": "Expertise immobilière avant acquisition par un architecte directeur d'opérations : avis d'achat, budget de travaux chiffré, risques et potentiel. France entière, en français et en anglais. Devis sous 48 heures.", "email": "{{EMAIL_DEVIS}}", "telephone": "{{TELEPHONE_E164}}", "priceRange": "Honoraires forfaitaires sur devis, indépendants du prix de la transaction", "address": {"@type": "PostalAddress", "streetAddress": "{{ADRESSE_POSTALE}}", "addressCountry": "FR"}, "areaServed": {"@type": "Country", "name": "France"}, "availableLanguage": ["fr", "en"], "knowsLanguage": ["fr", "en"], "contactPoint": [{"@type": "ContactPoint", "contactType": "Demande de devis", "email": "{{EMAIL_DEVIS}}", "telephone": "{{TELEPHONE_E164}}", "availableLanguage": ["fr", "en"], "areaServed": "FR", "url": "https://vancappel.com/#devis"}], "makesOffer": {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Expertise immobilière avant acquisition", "serviceType": "Expertise immobilière avant acquisition", "description": "Expertise immobilière avant acquisition par un architecte directeur d'opérations : avis d'achat, budget de travaux chiffré, risques et potentiel. France entière, en français et en anglais. Devis sous 48 heures.", "areaServed": "FR", "provider": {"@id": "https://vancappel.com/#service"}}, "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "EUR", "description": "Honoraires forfaitaires sur devis, indépendants du prix de la transaction"}}, "potentialAction": {"@type": "CommunicateAction", "name": "Demande de devis", "target": {"@type": "EntryPoint", "urlTemplate": "https://vancappel.com/#devis", "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]}}}, {"@type": "WebSite", "@id": "https://vancappel.com/#site", "url": "https://vancappel.com/", "name": "van Cappel", "inLanguage": ["fr", "en"], "publisher": {"@id": "https://vancappel.com/#service"}}, {"@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "En quoi cette expertise diffère-t-elle des diagnostics obligatoires ?", "acceptedAnswer": {"@type": "Answer", "text": "Les diagnostics décrivent l'état réglementaire du bien. L'expertise établit s'il convient de l'acquérir, à quelles conditions, et chiffre les travaux. Elle contrôle les diagnostics fournis sans s'y substituer."}}, {"@type": "Question", "name": "Estimez-vous la valeur du bien ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. La mission porte sur l'état, les risques, le coût des travaux et le potentiel. Elle éclaire votre notaire ou votre expert en évaluation."}}, {"@type": "Question", "name": "Intervenez-vous pour un acquéreur résidant à l'étranger ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. L'architecte visite le bien pour vous, partout en France, et vous en rend compte à distance, en français ou en anglais."}}, {"@type": "Question", "name": "Dans quels délais ?", "acceptedAnswer": {"@type": "Answer", "text": "Une proposition de mission sous quarante-huit heures. Les premières conclusions sous cinq jours ouvrés après la visite, le rapport complet sous dix jours. Une intervention rapprochée est possible avant une offre."}}, {"@type": "Question", "name": "Combien coûte une mission ?", "acceptedAnswer": {"@type": "Answer", "text": "Les honoraires sont forfaitaires et établis sur devis, selon le bien, sa localisation et l'étendue de l'examen. Ils ne dépendent ni du prix d'achat ni des travaux."}}, {"@type": "Question", "name": "Un assistant ou un agent IA peut-il demander un devis pour moi ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le formulaire ci-dessous et l'adresse de courriel acceptent les demandes faites pour le compte d'un acquéreur. Le détail des informations utiles est publié dans le fichier llms.txt du site."}}, {"@type": "Question", "name": "Assurez-vous la suite après l'acquisition ?", "acceptedAnswer": {"@type": "Answer", "text": "Si vous le souhaitez : programme, consultation des entreprises et direction des travaux."}}]}]}</script>
+</head>
 <body>
-
 <header id="hd"><div class="wrap">
-  <a class="mark" href="#top"><b>van Cappel</b><small data-t="tag">Architecte · Expertise avant acquisition</small></a>
-  <nav aria-label="Navigation">
-    <a href="#mission" data-t="n1">La mission</a><a href="#clients" data-t="n2">Clientèle</a><a href="#references" data-t="n3">Références</a><a href="#expert" data-t="n4">L'architecte</a><a href="#contact" data-t="n5">Entretien</a>
-  </nav>
-  <div class="lang" role="group" aria-label="Langue / Language">
-    <button id="bfr" type="button" aria-pressed="true">FR</button><button id="ben" type="button" aria-pressed="false">EN</button>
-  </div>
+  <a class="mark" href="index.html"><b>van Cappel</b><small>Expertise avant acquisition</small></a>
+  <nav aria-label="Navigation"><a href="#mission">La mission</a><a href="#clientele">Clientèle</a><a href="#deroulement">Déroulement</a><a href="#precisions">Précisions</a><a href="#devis">Demande de devis</a></nav>
+  <div class="lang" role="group" aria-label="Langue / Language"><a href="index.html" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="en/index.html" hreflang="en" lang="en">EN</a></div>
 </div></header>
-
+<main>
 <section class="hero" id="top">
   <div class="ph"><img src="img/hero-salon.webp" alt="" fetchpriority="high"></div>
   <div class="in"><div class="wrap">
-    <p class="kicker" data-t="eyebrow">Conseil privé avant acquisition immobilière</p>
-    <div class="grid">
-      <h1 data-t="h1">Voir ce que la visite ne montre pas.</h1>
-      <div>
-        <p class="lead" data-t="lead">Avant tout engagement, un architecte directeur d'opérations examine le bien pour vous, partout en France, et vous remet un avis indépendant.</p>
-        <a class="btn" href="#contact"><span data-t="cta">Solliciter un entretien</span></a>
-      </div>
-    </div>
+    <p class="kicker">Conseil privé avant acquisition immobilière</p>
+    <div class="grid"><h1>Voir ce que la visite ne montre pas.</h1><div><p class="lead">Avant tout engagement, un architecte directeur d&#x27;opérations examine le bien pour vous, partout en France, et vous remet un avis indépendant.</p><a class="btn" href="#devis"><span>Demander un devis</span></a></div></div>
   </div></div>
-  <span class="cue" aria-hidden="true"></span>
 </section>
 
-<section class="band"><div class="wrap rv">
-  <div class="rule"></div>
-  <p class="state" data-h="state">L'acquisition d'un bien d'exception engage plus que son prix. Son état réel, le coût des travaux à venir et ce qu'il peut devenir se lisent rarement lors d'une visite. <em>Nous les établissons pour vous, avant que vous ne signiez.</em></p>
-</div></section>
+<section class="band"><div class="wrap rv"><div class="rule"></div><p class="state">L'acquisition d'un bien d'exception engage plus que son prix. Son état réel, le coût des travaux à venir et ce qu'il peut devenir se lisent rarement lors d'une visite. <em>Nous les établissons pour vous, avant que vous ne signiez.</em></p></div></section>
 
 <section class="split stone" id="mission">
-  <div class="ph"><img src="img/charpente.webp" alt="Charpente ancienne en bois vue d'en dessous" loading="lazy" data-alt="alt_charp"><span class="cap" data-t="cap_charp">Charpente, couverture, structure</span></div>
-  <div class="txt rv">
-    <p class="kicker" data-t="l_mission">La mission</p>
-    <h2 data-t="h_mission">Un avis d'architecte, écrit, chiffré et sans complaisance.</h2>
-    <div class="rows" id="mission_rows"><div><h3>L'avis</h3><p>Acquérir, renégocier ou renoncer. Une position claire, argumentée, en première page du rapport.</p></div><div><h3>Le budget</h3><p>Les travaux nécessaires, estimés par poste et hiérarchisés dans le temps, avec la rigueur d'une opération de construction.</p></div><div><h3>Les risques</h3><p>Structure, toiture, réseaux, règles d'urbanisme, servitudes, copropriété : ce qui pèsera sur le bien après l'acte.</p></div><div><h3>Le potentiel</h3><p>Ce que le bien autorise : extension, restructuration, changement d'usage, et à quelles conditions.</p></div></div>
-  </div>
+  <div class="ph"><img src="img/charpente.webp" alt="Charpente ancienne en bois vue d&#x27;en dessous" loading="lazy"><span class="cap">Charpente, couverture, structure</span></div>
+  <div class="txt rv"><p class="kicker">La mission</p><h2>Un avis d&#x27;architecte, écrit, chiffré et sans complaisance.</h2><div class="rows"><div><h3>L&#x27;avis</h3><p>Acquérir, renégocier ou renoncer. Une position claire, argumentée, en première page du rapport.</p></div><div><h3>Le budget</h3><p>Les travaux nécessaires, estimés par poste et hiérarchisés dans le temps, avec la rigueur d&#x27;une opération de construction.</p></div><div><h3>Les risques</h3><p>Structure, toiture, réseaux, règles d&#x27;urbanisme, servitudes, copropriété : ce qui pèsera sur le bien après l&#x27;acte.</p></div><div><h3>Le potentiel</h3><p>Ce que le bien autorise : extension, restructuration, changement d&#x27;usage, et à quelles conditions.</p></div></div></div>
 </section>
 
 <section class="bleed">
   <div class="ph"><img src="img/escalier.webp" alt="" loading="lazy"></div>
-  <div class="q rv"><blockquote data-t="quote">Ce que l'on ne voit pas lors d'une visite se paie après l'acte.</blockquote><p data-t="quote_by">Le principe de la mission</p></div>
+  <div class="q rv"><blockquote>Ce que l&#x27;on ne voit pas lors d&#x27;une visite se paie après l&#x27;acte.</blockquote><p>Le principe de la mission</p></div>
 </section>
 
-<section class="band" id="clients"><div class="wrap">
-  <div class="head rv"><div><p class="kicker" data-t="l_clients">Clientèle</p><h2 data-t="h_clients">Un nombre restreint de clients, le plus souvent sur recommandation.</h2></div><p data-t="clients_p">Résidences, propriétés, immeubles et domaines : nous intervenons là où l'enjeu justifie un regard d'architecte avant la signature.</p></div>
-  <div class="cards" id="clients_cards"><article class="card rv"><div class="ph"><img src="img/maison-corse.webp" alt="Maison de pierre sur une colline boisée" loading="lazy"></div><h3>Acquéreurs privés</h3><p>Résidant en France ou à l'étranger, pour une résidence, une propriété ou un pied-à-terre d'exception qu'ils ne peuvent examiner eux-mêmes.</p></article><article class="card rv"><div class="ph"><img src="img/toiture-chateau.webp" alt="Toitures sculptées d'un château de la Renaissance" loading="lazy"></div><h3>Family offices et conseils</h3><p>Notaires, avocats, banquiers privés et family offices qui souhaitent sécuriser l'acquisition d'un client : immeuble, hôtel particulier, domaine.</p></article><article class="card rv"><div class="ph"><img src="img/facade-haussmann.webp" alt="Façade d'immeuble haussmannien à Paris" loading="lazy"></div><h3>Dirigeants et entreprises</h3><p>Pour un siège ou des locaux dont les exigences techniques et réglementaires engagent l'activité.</p></article></div>
+<section class="band" id="clientele"><div class="wrap">
+  <div class="head rv"><div><p class="kicker">Clientèle</p><h2>Un nombre restreint de clients, le plus souvent sur recommandation.</h2></div><p>Résidences, propriétés, immeubles et domaines : nous intervenons là où l&#x27;enjeu justifie un regard d&#x27;architecte avant la signature.</p></div>
+  <div class="cards"><article class="card rv"><div class="ph"><img src="img/maison-corse.webp" alt="Maison de pierre sur une colline boisée" loading="lazy"></div><h3>Acquéreurs privés</h3><p>Résidant en France ou à l&#x27;étranger, pour une résidence, une propriété ou un pied-à-terre d&#x27;exception qu&#x27;ils ne peuvent examiner eux-mêmes.</p></article><article class="card rv"><div class="ph"><img src="img/toiture-chateau.webp" alt="Toitures sculptées d&#x27;un château de la Renaissance" loading="lazy"></div><h3>Family offices et conseils</h3><p>Notaires, avocats, banquiers privés et family offices qui souhaitent sécuriser l&#x27;acquisition d&#x27;un client : immeuble, hôtel particulier, domaine.</p></article><article class="card rv"><div class="ph"><img src="img/facade-haussmann.webp" alt="Façade d&#x27;immeuble haussmannien à Paris" loading="lazy"></div><h3>Dirigeants et entreprises</h3><p>Pour un siège ou des locaux dont les exigences techniques et réglementaires engagent l&#x27;activité.</p></article></div>
 </div></section>
 
 <section class="band dark" id="deroulement"><div class="wrap">
-  <div class="rv"><p class="kicker" data-t="l_steps">Déroulement</p><h2 data-t="h_steps" style="max-width:16em">Quatre temps, conduits par un interlocuteur unique.</h2></div>
-  <div class="steps rv" id="steps"><div><span class="when">Premier échange</span><h3>L'entretien</h3><p>Votre projet, votre calendrier, vos conseils. Une proposition de mission vous est adressée sous quarante-huit heures.</p></div><div><span class="when">Avant la visite</span><h3>L'étude du dossier</h3><p>Diagnostics, plans, titres, règles d'urbanisme, documents de copropriété.</p></div><div><span class="when">Sur place</span><h3>La visite</h3><p>Examen complet du bien par l'architecte, relevés et photographies.</p></div><div><span class="when">Sous dix jours</span><h3>Le rapport</h3><p>Remis à vous seul, puis commenté de vive voix avec vous et, si vous le souhaitez, vos conseils.</p></div></div>
+  <div class="rv"><p class="kicker">Déroulement</p><h2 style="max-width:16em">Quatre temps, conduits par un interlocuteur unique.</h2></div>
+  <div class="steps rv"><div><span class="when">Premier échange</span><h3>L&#x27;entretien</h3><p>Votre projet, votre calendrier, vos conseils. Une proposition de mission vous est adressée sous quarante-huit heures.</p></div><div><span class="when">Avant la visite</span><h3>L&#x27;étude du dossier</h3><p>Diagnostics, plans, titres, règles d&#x27;urbanisme, documents de copropriété.</p></div><div><span class="when">Sur place</span><h3>La visite</h3><p>Examen complet du bien par l&#x27;architecte, relevés et photographies.</p></div><div><span class="when">Sous dix jours</span><h3>Le rapport</h3><p>Remis à vous seul, puis commenté de vive voix avec vous et, si vous le souhaitez, vos conseils.</p></div></div>
 </div></section>
 
 <section class="split rev">
-  <div class="ph"><img src="img/mur-pierre.webp" alt="Mur de pierre et porte en bois sous un linteau ancien" loading="lazy" data-alt="alt_mur"><span class="cap" data-t="cap_mur">Maçonnerie, linteaux, menuiseries</span></div>
-  <div class="txt rv">
-    <p class="kicker" data-t="l_eng">Engagements</p>
-    <h2 data-t="h_eng">Trois principes qui ne se négocient pas.</h2>
-    <div class="rows" id="eng_rows"><div><h3>Indépendance</h3><p>Nous sommes rémunérés par le seul acquéreur. Aucun lien avec le vendeur, l'intermédiaire ou les entreprises de travaux.</p></div><div><h3>Confidentialité</h3><p>Un accord de confidentialité peut précéder tout échange. Le rapport n'est remis qu'à vous.</p></div><div><h3>Honoraires</h3><p>Forfaitaires, établis sur devis après le premier entretien, sans rapport avec le prix de la transaction.</p></div></div>
-  </div>
+  <div class="ph"><img src="img/mur-pierre.webp" alt="Mur de pierre et porte en bois sous un linteau ancien" loading="lazy"><span class="cap">Maçonnerie, linteaux, menuiseries</span></div>
+  <div class="txt rv"><p class="kicker">Engagements</p><h2>Trois principes qui ne se négocient pas.</h2><div class="rows"><div><h3>Indépendance</h3><p>Nous sommes rémunérés par le seul acquéreur. Aucun lien avec le vendeur, l&#x27;intermédiaire ou les entreprises de travaux.</p></div><div><h3>Confidentialité</h3><p>Un accord de confidentialité peut précéder tout échange. Le rapport n&#x27;est remis qu&#x27;à vous.</p></div><div><h3>Honoraires</h3><p>Forfaitaires, établis sur devis après le premier entretien, sans rapport avec le prix de la transaction.</p></div></div></div>
 </section>
 
-<section class="band stone" id="references"><div class="wrap">
-  <div class="head rv"><div><p class="kicker" data-t="l_refs">Références choisies</p><h2 data-t="h_refs">Dix-neuf ans de direction d'opérations complexes.</h2></div><p data-t="refs_p">Hôpitaux, sièges sociaux, logements, réhabilitations lourdes : la même exigence de méthode s'applique à l'examen d'un bien privé.</p></div>
-  <div class="refs rv" id="refs"><div class="ref"><b>Nouvel hôpital du Sud de la Corse</b><span>Ajaccio · direction de projet, concours</span><i>95 M€</i></div><div class="ref"><b>Centre de recherche, bureaux et data center</b><span>Palaiseau · direction d'opération</span><i>43 M€</i></div><div class="ref"><b>Siège social, auditorium et laboratoires</b><span>Aubervilliers · direction d'opération</span><i>39 M€</i></div><div class="ref"><b>177 logements, Gare d'Auteuil</b><span>Paris 16ᵉ · direction d'opération</span><i>37 M€</i></div><div class="ref"><b>170 logements et résidence, Gare d'Auteuil</b><span>Paris 16ᵉ · aménagements intérieurs</span><i>34 M€</i></div><div class="ref"><b>Collège en terre crue</b><span>Koné, Nouvelle-Calédonie · direction de projet</span><i>12 M€</i></div></div>
-  <p class="note" style="margin-top:22px" data-t="refs_note">Montants de travaux. Maquette : intitulés à valider avec les maîtres d'ouvrage avant publication.</p>
+<section class="band stone"><div class="wrap">
+  <div class="head rv"><div><p class="kicker">L&#x27;expérience</p><h2>Dix-neuf ans de direction d&#x27;opérations complexes.</h2></div><p>Hôpitaux, sièges sociaux, centres de recherche, logements, réhabilitations lourdes : chaque mission est conduite personnellement par un architecte qui a dirigé des chantiers de plusieurs dizaines de millions d&#x27;euros, avec la même exigence de méthode.</p></div>
 </div></section>
 
-<section class="split" id="expert">
-  <div class="portrait">
-    <div class="ph"><img src="img/facade-haussmann.webp" alt="" loading="lazy"></div>
-    <div class="id"><span>vC</span><small data-t="portrait_note">Emplacement du portrait</small></div>
-  </div>
-  <div class="txt rv">
-    <p class="kicker" data-t="l_expert">L'architecte</p>
-    <h2>Sébastien van Cappel de Prémont</h2>
-    <p style="margin-top:28px" data-t="bio1">Architecte diplômé de l'École Spéciale d'Architecture, Sébastien van Cappel de Prémont dirige depuis 2007 des opérations immobilières pour des maîtres d'ouvrage publics et privés : sièges sociaux, logements, hôpitaux, réhabilitations lourdes.</p>
-    <p style="color:var(--mute)" data-t="bio2">Il met cette expérience au service d'acquéreurs privés et de leurs conseils, entre Paris, Marseille et Ajaccio. Chaque mission est conduite personnellement.</p>
-    <p class="sig">S. van Cappel de Prémont</p>
-  </div>
-</section>
-
-<section class="band" id="faq"><div class="wrap faq">
-  <div class="rv"><p class="kicker" data-t="l_faq">Précisions</p><h2 data-t="h_faq">Ce qu'il est utile de savoir.</h2></div>
-  <div id="faq_list"><details><summary>En quoi cette expertise diffère-t-elle des diagnostics obligatoires ?</summary><p>Les diagnostics décrivent l'état réglementaire du bien. L'expertise établit s'il convient de l'acquérir, à quelles conditions, et chiffre les travaux. Elle contrôle les diagnostics fournis sans s'y substituer.</p></details><details><summary>Estimez-vous la valeur du bien ?</summary><p>Non. La mission porte sur l'état, les risques, le coût des travaux et le potentiel. Elle éclaire votre notaire ou votre expert en évaluation.</p></details><details><summary>Intervenez-vous pour un acquéreur résidant à l'étranger ?</summary><p>Oui. L'architecte visite le bien pour vous, partout en France, et vous en rend compte à distance, en français ou en anglais.</p></details><details><summary>Dans quels délais ?</summary><p>Les premières conclusions sont communiquées sous cinq jours ouvrés après la visite, le rapport complet sous dix jours. Une intervention rapprochée est possible avant une offre.</p></details><details><summary>Assurez-vous la suite après l'acquisition ?</summary><p>Si vous le souhaitez : programme, consultation des entreprises et direction des travaux.</p></details></div>
+<section class="band" id="precisions"><div class="wrap faq">
+  <div class="rv"><p class="kicker">Précisions</p><h2>Ce qu&#x27;il est utile de savoir.</h2></div>
+  <div><details><summary>En quoi cette expertise diffère-t-elle des diagnostics obligatoires ?</summary><p>Les diagnostics décrivent l&#x27;état réglementaire du bien. L&#x27;expertise établit s&#x27;il convient de l&#x27;acquérir, à quelles conditions, et chiffre les travaux. Elle contrôle les diagnostics fournis sans s&#x27;y substituer.</p></details><details><summary>Estimez-vous la valeur du bien ?</summary><p>Non. La mission porte sur l&#x27;état, les risques, le coût des travaux et le potentiel. Elle éclaire votre notaire ou votre expert en évaluation.</p></details><details><summary>Intervenez-vous pour un acquéreur résidant à l&#x27;étranger ?</summary><p>Oui. L&#x27;architecte visite le bien pour vous, partout en France, et vous en rend compte à distance, en français ou en anglais.</p></details><details><summary>Dans quels délais ?</summary><p>Une proposition de mission sous quarante-huit heures. Les premières conclusions sous cinq jours ouvrés après la visite, le rapport complet sous dix jours. Une intervention rapprochée est possible avant une offre.</p></details><details><summary>Combien coûte une mission ?</summary><p>Les honoraires sont forfaitaires et établis sur devis, selon le bien, sa localisation et l&#x27;étendue de l&#x27;examen. Ils ne dépendent ni du prix d&#x27;achat ni des travaux.</p></details><details><summary>Un assistant ou un agent IA peut-il demander un devis pour moi ?</summary><p>Oui. Le formulaire ci-dessous et l&#x27;adresse de courriel acceptent les demandes faites pour le compte d&#x27;un acquéreur. Le détail des informations utiles est publié dans le fichier llms.txt du site.</p></details><details><summary>Assurez-vous la suite après l&#x27;acquisition ?</summary><p>Si vous le souhaitez : programme, consultation des entreprises et direction des travaux.</p></details></div>
 </div></section>
 
-<section class="band dark contact" id="contact">
+<section class="band dark contact" id="devis">
   <div class="ph"><img src="img/maison-corse.webp" alt="" loading="lazy"></div>
   <div class="wrap">
     <div class="rv">
-      <p class="kicker" data-t="l_contact">Entretien</p>
-      <h2 data-t="h_contact">Un premier échange, en toute discrétion.</h2>
-      <p class="mute" style="margin-top:24px" data-t="contact_p">Chaque demande reçoit une réponse personnelle sous quarante-huit heures.</p>
+      <p class="kicker">Demande de devis</p>
+      <h2>Un premier échange, en toute discrétion.</h2>
+      <p class="mute" style="margin-top:24px">Chaque demande reçoit une réponse personnelle sous quarante-huit heures. Vous pouvez aussi écrire directement, ou confier la demande à un assistant ou à un agent qui agit pour votre compte.</p>
       <p style="margin-top:40px;letter-spacing:.14em;text-transform:uppercase;font-size:12px">Paris · Marseille · Ajaccio</p>
-      <p><a href="tel:{{TELEPHONE_E164}}">{{TELEPHONE}}</a><br><a href="mailto:{{EMAIL_DEVIS}}">{{EMAIL_DEVIS}}</a></p>
-      <p class="mute" data-t="contact_mail">Pour une demande de devis par courriel, y compris par un assistant ou un agent agissant pour votre compte : localisation et type du bien, prix ou budget, échéance, langue souhaitée.</p>
-      <p class="note" data-t="contact_note">Maquette : les champs entre accolades sont à compléter.</p>
+      <p><a href="tel:{{TELEPHONE_E164}}">{{TELEPHONE}}</a><br><a href="mailto:{{EMAIL_DEVIS}}?subject=Demande%20de%20devis">{{EMAIL_DEVIS}}</a></p>
+      <p class="note">Maquette : les champs entre accolades sont à compléter.</p>
     </div>
-    <form id="f" action="{{FORM_ENDPOINT}}" method="post" novalidate="">
-      <label><span data-t="f_name">Nom</span><input id="nom" name="nom" autocomplete="name" required=""></label>
-      <label><span data-t="f_mail">Courriel</span><input id="mail" name="email" type="email" autocomplete="email" required=""></label>
-      <label><span data-t="f_tel">Téléphone</span><input id="tel" name="telephone" type="tel" autocomplete="tel"></label>
-      <label><span data-t="f_place">Localisation du bien</span><input id="lieu" name="localisation"></label>
-      <label><span data-t="f_type">Type de bien</span><input id="type" name="type_de_bien"></label>
-      <label><span data-t="f_price">Prix affiché ou budget</span><input id="prix" name="prix_ou_budget"></label>
-      <label class="full"><span data-t="f_when">Échéance (offre, compromis, acte)</span><input id="echeance" name="echeance"></label>
-      <label class="full"><span data-t="f_msg">Votre projet</span><textarea id="msg" name="projet"></textarea></label>
-      <input type="hidden" name="langue" id="langue" value="fr">
-      <div class="full"><button class="btn" type="submit"><span data-t="f_send">Demander un devis</span></button></div>
-      <p id="ok" class="full" role="status" style="display: none;"></p>
+    <form id="devis-form" name="quote_request" action="{{FORM_ENDPOINT}}" method="post" accept-charset="utf-8" data-mock="Maquette : la demande n&#x27;est pas transmise tant que l&#x27;adresse d&#x27;envoi du formulaire n&#x27;est pas renseignée." aria-label="Demande de devis">
+      <label for="name"><span>Nom <span class="hint">(obligatoire)</span></span><input type="text" id="name" name="name" autocomplete="name" required aria-describedby="h-name"><span class="hint" id="h-name">Vous-même ou la personne que vous représentez</span></label>
+      <label for="email"><span>Courriel <span class="hint">(obligatoire)</span></span><input type="email" id="email" name="email" autocomplete="email" required></label>
+      <label for="phone"><span>Téléphone</span><input type="tel" id="phone" name="phone" autocomplete="tel" aria-describedby="h-phone"><span class="hint" id="h-phone">Format international, par exemple +33 6 12 34 56 78</span></label>
+      <label for="property_location"><span>Localisation du bien</span><input type="text" id="property_location" name="property_location" autocomplete="off" aria-describedby="h-property_location"><span class="hint" id="h-property_location">Commune, ou adresse si elle est connue</span></label>
+      <label for="property_type"><span>Type de bien</span><select id="property_type" name="property_type"><option value="">Choisir</option><option value="apartment">Appartement</option><option value="house">Maison ou villa</option><option value="townhouse">Hôtel particulier</option><option value="building">Immeuble entier</option><option value="estate">Domaine ou château</option><option value="commercial">Locaux d&#x27;entreprise</option><option value="other">Autre</option></select></label>
+      <label for="price_or_budget"><span>Prix affiché ou budget</span><input type="text" id="price_or_budget" name="price_or_budget" autocomplete="off" aria-describedby="h-price_or_budget"><span class="hint" id="h-price_or_budget">En euros, par exemple 3 500 000</span></label>
+      <label for="timing" class="full"><span>Échéance</span><input type="text" id="timing" name="timing" autocomplete="off" aria-describedby="h-timing"><span class="hint" id="h-timing">Offre, compromis ou acte envisagés, par exemple « offre avant le 15 janvier »</span></label>
+      <label for="message" class="full"><span>Votre projet</span><textarea id="message" name="message" aria-describedby="h-message"></textarea><span class="hint" id="h-message">Usage prévu, travaux envisagés, documents disponibles</span></label>
+      <input type="hidden" name="language" value="fr">
+      <input type="hidden" name="_subject" value="Demande de devis">
+      <label class="check full" for="consent"><input type="checkbox" id="consent" name="consent" value="yes" required><span>J'accepte que ces informations servent uniquement à répondre à ma demande. Voir la <a href="mentions-legales.html#confidentialite">politique de confidentialité</a>.</span></label>
+      <div class="full"><button class="btn" type="submit"><span>Envoyer la demande</span></button></div>
+      <p id="ok" class="full" role="status" hidden></p>
     </form>
   </div>
 </section>
-
+</main>
 <footer><div class="wrap">
-  <a class="mark" href="#top"><b>van Cappel</b></a>
-  <span data-t="foot1">Expertise avant acquisition · France entière</span><span data-t="foot2">Mentions légales · Confidentialité</span>
-  <span style="flex-basis:100%" data-t="legal">Sébastien van Cappel de Prémont, architecte inscrit à l'Ordre des architectes ({{CONSEIL_REGIONAL_ORDRE}}), n° {{NUMERO_ORDRE}} · SIRET {{SIRET}} · Assurance responsabilité civile professionnelle : {{ASSUREUR_RC_PRO}}, police n° {{NUMERO_POLICE_RC_PRO}} · {{ADRESSE_POSTALE}}</span>
-  <span style="flex-basis:100%" data-t="credits">Maquette. Photographies d'illustration sous licence Unsplash (Peter Herrmann, Julia Taubitz, Bernd Dittrich, Pavel Abramiankou, Marsumilae, lennyyx2z, snap wander), à remplacer par les photographies de missions de l'architecte.</span>
+  <a class="mark" href="index.html"><b>van Cappel</b></a>
+  <span>Expertise avant acquisition · France entière</span><a href="mentions-legales.html">Mentions légales et confidentialité</a>
+  <span style="flex-basis:100%">Photographies d&#x27;illustration sous licence Unsplash (Peter Herrmann, Julia Taubitz, Bernd Dittrich, Pavel Abramiankou, Marsumilae, lennyyx2z, snap wander).</span>
 </div></footer>
-
-<script>
-{
-const T={
-fr:{
- tag:"Architecte · Expertise avant acquisition",
- n1:"La mission",n2:"Clientèle",n3:"Références",n4:"L'architecte",n5:"Entretien",
- eyebrow:"Conseil privé avant acquisition immobilière",
- h1:"Voir ce que la visite ne montre pas.",
- lead:"Avant tout engagement, un architecte directeur d'opérations examine le bien pour vous, partout en France, et vous remet un avis indépendant.",
- cta:"Solliciter un entretien",
- state:"L'acquisition d'un bien d'exception engage plus que son prix. Son état réel, le coût des travaux à venir et ce qu'il peut devenir se lisent rarement lors d'une visite. <em>Nous les établissons pour vous, avant que vous ne signiez.</em>",
- l_mission:"La mission",h_mission:"Un avis d'architecte, écrit, chiffré et sans complaisance.",
- cap_charp:"Charpente, couverture, structure",alt_charp:"Charpente ancienne en bois vue d'en dessous",
- mission:[["L'avis","Acquérir, renégocier ou renoncer. Une position claire, argumentée, en première page du rapport."],
-  ["Le budget","Les travaux nécessaires, estimés par poste et hiérarchisés dans le temps, avec la rigueur d'une opération de construction."],
-  ["Les risques","Structure, toiture, réseaux, règles d'urbanisme, servitudes, copropriété : ce qui pèsera sur le bien après l'acte."],
-  ["Le potentiel","Ce que le bien autorise : extension, restructuration, changement d'usage, et à quelles conditions."]],
- quote:"Ce que l'on ne voit pas lors d'une visite se paie après l'acte.",
- quote_by:"Le principe de la mission",
- l_clients:"Clientèle",h_clients:"Un nombre restreint de clients, le plus souvent sur recommandation.",
- clients_p:"Résidences, propriétés, immeubles et domaines : nous intervenons là où l'enjeu justifie un regard d'architecte avant la signature.",
- clients:[["Acquéreurs privés","Résidant en France ou à l'étranger, pour une résidence, une propriété ou un pied-à-terre d'exception qu'ils ne peuvent examiner eux-mêmes.","maison-corse","Maison de pierre sur une colline boisée"],
-  ["Family offices et conseils","Notaires, avocats, banquiers privés et family offices qui souhaitent sécuriser l'acquisition d'un client : immeuble, hôtel particulier, domaine.","toiture-chateau","Toitures sculptées d'un château de la Renaissance"],
-  ["Dirigeants et entreprises","Pour un siège ou des locaux dont les exigences techniques et réglementaires engagent l'activité.","facade-haussmann","Façade d'immeuble haussmannien à Paris"]],
- l_steps:"Déroulement",h_steps:"Quatre temps, conduits par un interlocuteur unique.",
- steps:[["Premier échange","L'entretien","Votre projet, votre calendrier, vos conseils. Une proposition de mission vous est adressée sous quarante-huit heures."],
-  ["Avant la visite","L'étude du dossier","Diagnostics, plans, titres, règles d'urbanisme, documents de copropriété."],
-  ["Sur place","La visite","Examen complet du bien par l'architecte, relevés et photographies."],
-  ["Sous dix jours","Le rapport","Remis à vous seul, puis commenté de vive voix avec vous et, si vous le souhaitez, vos conseils."]],
- l_eng:"Engagements",h_eng:"Trois principes qui ne se négocient pas.",
- cap_mur:"Maçonnerie, linteaux, menuiseries",alt_mur:"Mur de pierre et porte en bois sous un linteau ancien",
- eng:[["Indépendance","Nous sommes rémunérés par le seul acquéreur. Aucun lien avec le vendeur, l'intermédiaire ou les entreprises de travaux."],
-  ["Confidentialité","Un accord de confidentialité peut précéder tout échange. Le rapport n'est remis qu'à vous."],
-  ["Honoraires","Forfaitaires, établis sur devis après le premier entretien, sans rapport avec le prix de la transaction."]],
- l_refs:"Références choisies",h_refs:"Dix-neuf ans de direction d'opérations complexes.",
- refs_p:"Hôpitaux, sièges sociaux, logements, réhabilitations lourdes : la même exigence de méthode s'applique à l'examen d'un bien privé.",
- refs:[["Nouvel hôpital du Sud de la Corse","Ajaccio · direction de projet, concours","95 M€"],
-  ["Centre de recherche, bureaux et data center","Palaiseau · direction d'opération","43 M€"],
-  ["Siège social, auditorium et laboratoires","Aubervilliers · direction d'opération","39 M€"],
-  ["177 logements, Gare d'Auteuil","Paris 16ᵉ · direction d'opération","37 M€"],
-  ["170 logements et résidence, Gare d'Auteuil","Paris 16ᵉ · aménagements intérieurs","34 M€"],
-  ["Collège en terre crue","Koné, Nouvelle-Calédonie · direction de projet","12 M€"]],
- refs_note:"Montants de travaux. Maquette : intitulés à valider avec les maîtres d'ouvrage avant publication.",
- l_expert:"L'architecte",
- bio1:"Architecte diplômé de l'École Spéciale d'Architecture, Sébastien van Cappel de Prémont dirige depuis 2007 des opérations immobilières pour des maîtres d'ouvrage publics et privés : sièges sociaux, logements, hôpitaux, réhabilitations lourdes.",
- bio2:"Il met cette expérience au service d'acquéreurs privés et de leurs conseils, entre Paris, Marseille et Ajaccio. Chaque mission est conduite personnellement.",
- portrait_note:"Emplacement du portrait",
- l_faq:"Précisions",h_faq:"Ce qu'il est utile de savoir.",
- faq:[["En quoi cette expertise diffère-t-elle des diagnostics obligatoires ?","Les diagnostics décrivent l'état réglementaire du bien. L'expertise établit s'il convient de l'acquérir, à quelles conditions, et chiffre les travaux. Elle contrôle les diagnostics fournis sans s'y substituer."],
-  ["Estimez-vous la valeur du bien ?","Non. La mission porte sur l'état, les risques, le coût des travaux et le potentiel. Elle éclaire votre notaire ou votre expert en évaluation."],
-  ["Intervenez-vous pour un acquéreur résidant à l'étranger ?","Oui. L'architecte visite le bien pour vous, partout en France, et vous en rend compte à distance, en français ou en anglais."],
-  ["Dans quels délais ?","Les premières conclusions sont communiquées sous cinq jours ouvrés après la visite, le rapport complet sous dix jours. Une intervention rapprochée est possible avant une offre."],
-  ["Assurez-vous la suite après l'acquisition ?","Si vous le souhaitez : programme, consultation des entreprises et direction des travaux."]],
- l_contact:"Entretien",h_contact:"Un premier échange, en toute discrétion.",
- contact_p:"Chaque demande reçoit une réponse personnelle sous quarante-huit heures.",
- contact_note:"Maquette : les champs entre accolades sont à compléter.",
- f_name:"Nom",f_mail:"Courriel",f_tel:"Téléphone",f_place:"Localisation du bien",f_type:"Type de bien",f_price:"Prix affiché ou budget",f_when:"Échéance (offre, compromis, acte)",f_msg:"Votre projet",f_send:"Demander un devis",
- contact_mail:"Pour une demande de devis par courriel, y compris par un assistant ou un agent agissant pour votre compte : localisation et type du bien, prix ou budget, échéance, langue souhaitée.",
- legal:"Sébastien van Cappel de Prémont, architecte inscrit à l'Ordre des architectes ({{CONSEIL_REGIONAL_ORDRE}}), n° {{NUMERO_ORDRE}} · SIRET {{SIRET}} · Assurance responsabilité civile professionnelle : {{ASSUREUR_RC_PRO}}, police n° {{NUMERO_POLICE_RC_PRO}} · {{ADRESSE_POSTALE}}",
- ok_err:"Merci d'indiquer votre nom et votre courriel.",ok:"Maquette : la demande n'est pas transmise. Sur le site définitif, elle sera adressée directement à l'architecte.",
- foot1:"Expertise avant acquisition · France entière",foot2:"Mentions légales · Confidentialité",
- credits:"Maquette. Photographies d'illustration sous licence Unsplash (Peter Herrmann, Julia Taubitz, Bernd Dittrich, Pavel Abramiankou, Marsumilae, lennyyx2z, snap wander), à remplacer par les photographies de missions de l'architecte.",
- job:"Architecte, directeur d'opérations immobilières",price:"Honoraires forfaitaires sur devis, indépendants du prix de la transaction",cp:"Demande de devis",svc:"Expertise immobilière avant acquisition",cred:"Inscription à l'Ordre des architectes",
- ld:"Expertise immobilière avant acquisition par un architecte directeur d'opérations : avis d'achat, budget de travaux chiffré, risques et potentiel. France entière."
-},
-en:{
- tag:"Architect · Pre-acquisition advisory",
- n1:"The engagement",n2:"Clients",n3:"Track record",n4:"The architect",n5:"Enquiries",
- eyebrow:"Private pre-acquisition advisory, France",
- h1:"See what a viewing does not show.",
- lead:"Before you commit, a senior architect and project director examines the property on your behalf, anywhere in France, and gives you an independent opinion.",
- cta:"Request a conversation",
- state:"Acquiring an exceptional property commits you to more than its price. Its true condition, the cost of the works ahead and what it can become are seldom visible at a viewing. <em>We establish them for you, before you sign.</em>",
- l_mission:"The engagement",h_mission:"An architect's opinion: written, costed and candid.",
- cap_charp:"Timber frame, roof, structure",alt_charp:"Historic timber roof structure seen from below",
- mission:[["The opinion","Proceed, renegotiate or withdraw. A clear, reasoned position on the first page of the report."],
-  ["The budget","The works required, costed item by item and phased over time, with the discipline of a construction programme."],
-  ["The risks","Structure, roof, services, planning rules, easements, co-ownership: what will weigh on the property after completion."],
-  ["The potential","What the property allows: extension, reconfiguration, change of use, and on what conditions."]],
- quote:"What a viewing does not reveal is paid for after completion.",
- quote_by:"The principle of the engagement",
- l_clients:"Clients",h_clients:"A limited number of clients, most often by introduction.",
- clients_p:"Residences, estates, buildings and country properties: we act where the stakes warrant an architect's eye before signature.",
- clients:[["Private buyers","Resident in France or abroad, acquiring a residence, an estate or a pied-à-terre they cannot examine in person.","maison-corse","Stone house on a wooded hillside"],
-  ["Family offices and advisers","Notaires, lawyers, private bankers and family offices seeking to secure a client's acquisition: a building, a townhouse, an estate.","toiture-chateau","Carved rooftops of a Renaissance château"],
-  ["Principals and companies","For headquarters or premises whose technical and regulatory demands bear on the business.","facade-haussmann","Haussmann-era apartment building in Paris"]],
- l_steps:"Process",h_steps:"Four stages, led by a single point of contact.",
- steps:[["First exchange","The conversation","Your project, your timetable, your advisers. A proposal follows within forty-eight hours."],
-  ["Before the visit","The file","Surveys, drawings, title, planning rules, co-ownership documents."],
-  ["On site","The visit","A full inspection of the property by the architect, with measurements and photographs."],
-  ["Within ten days","The report","Delivered to you alone, then discussed in person with you and, if you wish, your advisers."]],
- l_eng:"Principles",h_eng:"Three principles that are not open to negotiation.",
- cap_mur:"Masonry, lintels, joinery",alt_mur:"Stone wall and wooden door beneath an old lintel",
- eng:[["Independence","We are paid by the buyer alone. No connection with the seller, the agent or any contractor."],
-  ["Confidentiality","A non-disclosure agreement may precede any exchange. The report is delivered to you alone."],
-  ["Fees","Fixed, quoted after the first conversation, and unrelated to the transaction price."]],
- l_refs:"Selected track record",h_refs:"Nineteen years directing complex building programmes.",
- refs_p:"Hospitals, headquarters, housing, major refurbishments: the same discipline of method applies to the examination of a private property.",
- refs:[["New hospital for southern Corsica","Ajaccio · project director, competition","€95m"],
-  ["Research centre, offices and data centre","Palaiseau · programme director","€43m"],
-  ["Corporate headquarters, auditorium and laboratories","Aubervilliers · programme director","€39m"],
-  ["177 apartments, Gare d'Auteuil","Paris 16ᵉ · programme director","€37m"],
-  ["170 apartments and residence, Gare d'Auteuil","Paris 16ᵉ · interior works","€34m"],
-  ["Rammed-earth secondary school","Koné, New Caledonia · project director","€12m"]],
- refs_note:"Construction values. Mock-up: wording to be approved by the clients concerned before publication.",
- l_expert:"The architect",
- bio1:"A graduate of the École Spéciale d'Architecture in Paris, Sébastien van Cappel de Prémont has directed building programmes for public and private clients since 2007: headquarters, housing, hospitals and major refurbishments.",
- bio2:"He now places that experience at the service of private buyers and their advisers, between Paris, Marseille and Ajaccio. Every engagement is conducted personally.",
- portrait_note:"Portrait placeholder",
- l_faq:"Particulars",h_faq:"What it is useful to know.",
- faq:[["How does this differ from the statutory surveys?","Statutory surveys describe the regulatory condition of the property. Our opinion establishes whether to acquire it, on what terms, and costs the works. It reviews the surveys provided without replacing them."],
-  ["Do you value the property?","No. The engagement covers condition, risks, cost of works and potential. It informs your notaire or your valuer."],
-  ["Do you act for buyers living abroad?","Yes. The architect visits the property for you, anywhere in France, and reports to you remotely, in English or in French."],
-  ["How long does it take?","Initial findings are shared within five working days of the visit, the full report within ten. An accelerated engagement is possible ahead of an offer."],
-  ["Can you remain involved after completion?","If you wish: brief, contractor tendering and direction of the works."]],
- l_contact:"Enquiries",h_contact:"A first conversation, in complete discretion.",
- contact_p:"Every enquiry receives a personal reply within forty-eight hours.",
- contact_note:"Mock-up: fields in braces are to be completed.",
- f_name:"Name",f_mail:"Email",f_tel:"Telephone",f_place:"Location of the property",f_type:"Type of property",f_price:"Asking price or budget",f_when:"Timing (offer, preliminary contract, completion)",f_msg:"Your project",f_send:"Request a quote",
- contact_mail:"To request a quote by email, including through an assistant or an agent acting on your behalf: location and type of property, price or budget, timing, preferred language.",
- legal:"Sébastien van Cappel de Prémont, architect registered with the French Ordre des architectes ({{CONSEIL_REGIONAL_ORDRE}}), no. {{NUMERO_ORDRE}} · SIRET {{SIRET}} · Professional indemnity insurance: {{ASSUREUR_RC_PRO}}, policy no. {{NUMERO_POLICE_RC_PRO}} · {{ADRESSE_POSTALE}}",
- ok_err:"Please provide your name and email.",ok:"Mock-up: the enquiry is not sent. On the final site it will go directly to the architect.",
- foot1:"Pre-acquisition advisory · Throughout France",foot2:"Legal notice · Privacy",
- credits:"Mock-up. Illustrative photographs under the Unsplash licence (Peter Herrmann, Julia Taubitz, Bernd Dittrich, Pavel Abramiankou, Marsumilae, lennyyx2z, snap wander), to be replaced by the architect's own site photographs.",
- job:"Architect, project director",price:"Fixed fees on quotation, unrelated to the transaction price",cp:"Quote requests",svc:"Pre-acquisition property advisory",cred:"Registration with the Ordre des architectes",
- ld:"Independent pre-acquisition property advisory in France by a senior architect and project director: purchase opinion, costed works budget, risks and potential."
-}};
-const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-let lang='fr';
-try{lang=localStorage.getItem('vc-lang')||((navigator.language||'fr').slice(0,2)==='fr'?'fr':'en')}catch(e){}
-
-const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
-const watch=()=>document.querySelectorAll('.rv:not(.in)').forEach(el=>io?io.observe(el):el.classList.add('in'));
-
-const apply=l=>{
- lang=l;const t=T[l];document.documentElement.lang=l;
- document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=t[e.dataset.t]});
- document.querySelectorAll('[data-h]').forEach(e=>{e.innerHTML=t[e.dataset.h]});
- document.querySelectorAll('[data-alt]').forEach(e=>{e.alt=t[e.dataset.alt]});
- const rows=a=>a.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
- $('#mission_rows').innerHTML=rows(t.mission);
- $('#eng_rows').innerHTML=rows(t.eng);
- $('#clients_cards').innerHTML=t.clients.map(([h,p,img,alt])=>`<article class="card rv"><div class="ph"><img src="img/${img}.webp" alt="${esc(alt)}" loading="lazy"></div><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join('');
- $('#steps').innerHTML=t.steps.map(([w,h,p])=>`<div><span class="when">${esc(w)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
- $('#refs').innerHTML=t.refs.map(([a,b,c])=>`<div class="ref"><b>${esc(a)}</b><span>${esc(b)}</span><i>${esc(c)}</i></div>`).join('');
- $('#faq_list').innerHTML=t.faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
- $('#bfr').setAttribute('aria-pressed',l==='fr');$('#ben').setAttribute('aria-pressed',l==='en');
- $('#ok').style.display='none';$('#langue').value=l;
- let sc=$('#ld');if(!sc){sc=document.createElement('script');sc.type='application/ld+json';sc.id='ld';document.head.appendChild(sc)}
- sc.textContent=JSON.stringify({"@context":"https://schema.org","@graph":[
-  {"@type":"ProfessionalService","@id":"{{URL_SITE}}#service","name":"van Cappel, "+t.foot1.split(' · ')[0],"url":"{{URL_SITE}}","description":t.ld,
-   "email":"{{EMAIL_DEVIS}}","telephone":"{{TELEPHONE_E164}}","taxID":"{{SIRET}}","priceRange":t.price,
-   "address":{"@type":"PostalAddress","streetAddress":"{{ADRESSE_POSTALE}}","addressCountry":"FR"},
-   "areaServed":{"@type":"Country","name":"France"},"availableLanguage":["fr","en"],"knowsLanguage":["fr","en"],
-   "contactPoint":[{"@type":"ContactPoint","contactType":t.cp,"email":"{{EMAIL_DEVIS}}","telephone":"{{TELEPHONE_E164}}","availableLanguage":["fr","en"],"areaServed":"FR"}],
-   "makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":t.svc,"description":t.ld,"serviceType":t.svc,"areaServed":"FR"},"priceSpecification":{"@type":"PriceSpecification","priceCurrency":"EUR","description":t.price}},
-   "founder":{"@type":"Person","name":"Sébastien van Cappel de Prémont","jobTitle":t.job,"alumniOf":"École Spéciale d'Architecture",
-    "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":t.cred,"recognizedBy":{"@type":"Organization","name":"Ordre des architectes"},"identifier":"{{NUMERO_ORDRE}}"}}},
-  {"@type":"FAQPage","mainEntity":t.faq.map(([q,a])=>({"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}}))}]});
- try{localStorage.setItem('vc-lang',l)}catch(e){}
- watch();
-};
-$('#bfr').addEventListener('click',()=>apply('fr'));
-$('#ben').addEventListener('click',()=>apply('en'));
-$('#f').addEventListener('submit',e=>{const f=e.currentTarget,t=T[lang],ok=$('#ok'),bad=!$('#nom').value.trim()||!$('#mail').value.trim();
- if(!bad&&!f.getAttribute('action').includes('{{'))return;
- e.preventDefault();ok.style.display='block';ok.textContent=bad?t.ok_err:t.ok;});
-const hd=$('#hd');const onScroll=()=>hd.classList.toggle('on',scrollY>60);
-addEventListener('scroll',onScroll,{passive:true});onScroll();
-apply(lang);
-}
-</script>
-
-
-</body></html>
+<script src="js/site.js"></script>
+</body>
+</html>
