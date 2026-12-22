@@ -44,6 +44,15 @@ legend{font-weight:600;font-size:14px;padding:0 6px}
 .mode button{font:inherit;font-size:14px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .mode button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--panel)}
 </style>
+<style>
+.presets{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted)}
+.presets button{font:inherit;font-size:14px;padding:7px 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.presets button:hover{border-color:var(--accent)}
+</style>
+<div class="presets"><span>Vues prêtes à l'emploi</span>
+<button type="button" id="p1">Laboratoires face aux officines</button>
+<button type="button" id="p2">Effet ciseau des officines</button>
+</div>
 <section class="controls" aria-label="Choix des séries">
 <fieldset><legend>Laboratoires, marché français</legend>
 <label class="ck"><input type="checkbox" id="s-lt" data-k="lt" checked><svg width="26" height="10" aria-hidden="true"><line data-s="lt" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5"/></svg>CA total, ville + hôpital</label>
@@ -56,6 +65,8 @@ legend{font-weight:600;font-size:14px;padding:0 6px}
 <label class="ck"><input type="checkbox" id="s-oc" data-k="oc"><svg width="26" height="10" aria-hidden="true"><line data-s="oc" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5" stroke-dasharray="2 3"/></svg>CA du réseau</label>
 <label class="ck"><input type="checkbox" id="s-om" data-k="om" checked><svg width="26" height="10" aria-hidden="true"><line data-s="om" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5" stroke-dasharray="2 3"/></svg>Marge commerciale</label>
 <label class="ck"><input type="checkbox" id="s-oe" data-k="oe"><svg width="26" height="10" aria-hidden="true"><line data-s="oe" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5" stroke-dasharray="2 3"/></svg>Excédent brut d'exploitation (EBE)</label>
+<label class="ck"><input type="checkbox" id="s-ox" data-k="ox" checked><svg width="26" height="10" aria-hidden="true"><line data-s="ox" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5" stroke-dasharray="9 3 2 3"/></svg>EBE hors rémunérations Covid (estimation)</label>
+<label class="ck"><input type="checkbox" id="s-op" data-k="op"><svg width="26" height="10" aria-hidden="true"><line data-s="op" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5" stroke-dasharray="2 3"/></svg>Charges de personnel</label>
 <div class="mode"><span>Affichage</span>
 <button type="button" id="mVal" aria-pressed="true">Milliards d'euros</button>
 <button type="button" id="mIdx" aria-pressed="false">Indice base 100</button></div>
@@ -70,6 +81,8 @@ legend{font-weight:600;font-size:14px;padding:0 6px}
 </style>
 <style>
 .split{display:flex;flex-direction:column;gap:24px}
+.split>*{min-width:0}
+.canvas-wrap{min-width:0;max-width:100%;overflow:hidden}
 @media (min-width:1024px){
 main{max-width:1320px}
 .split{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);align-items:start;gap:28px}
@@ -81,7 +94,7 @@ main{max-width:1320px}
 <section class="chart">
 <p id="status" aria-live="polite" aria-atomic="true"></p>
 <div class="canvas-wrap"><canvas id="chart" role="img" aria-label="Courbes des séries sélectionnées, 2015 à 2024"></canvas></div>
-<p class="cap">Trait plein : laboratoires. Pointillé : officines. Les valeurs 2024 des laboratoires sont provisoires. Ruptures de série statistique en 2015, 2017 et 2021 pour les données Eurostat ; changement de méthode du marché hospitalier en 2021.</p>
+<p class="cap">Trait plein : laboratoires. Pointillé : officines. Tiret-point : estimation. Les valeurs 2024 des laboratoires sont provisoires. Ruptures de série statistique en 2015, 2017 et 2021 pour les données Eurostat ; changement de méthode du marché hospitalier en 2021.</p>
 </section>
 
 <style>
@@ -98,6 +111,9 @@ main{max-width:1320px}
 <li>La marge des laboratoires sur leurs seules ventes en France n'est publiée par aucune source. L'EBE proposé ici est celui de l'industrie pharmaceutique implantée en France, toutes ventes confondues, dont environ 72 % à l'export en 2023. Il exclut les filiales commerciales de groupes étrangers.</li>
 <li>La marge commerciale des officines porte sur les ventes de marchandises. La source ne précise pas le traitement des honoraires de dispensation.</li>
 <li>L'EBE des officines est tiré vers le bas par le passage en société d'exercice libéral (34,6 % des officines en 2015, 61,6 % en 2022), la rémunération du titulaire devenant alors une charge.</li>
+<li>La marge commerciale est une marge brute : ventes de marchandises moins leur coût d'achat. L'EBE est ce qui reste après les charges externes et les charges de personnel, avant amortissements, intérêts d'emprunt et impôts. Aucune des deux n'est un résultat net.</li>
+<li>Les charges de personnel regroupent les salaires et les cotisations sociales des salariés. Elles n'incluent pas la rémunération des titulaires non salariés. Aucune série publique ne détaille l'énergie ou les loyers pour les officines.</li>
+<li>L'EBE hors Covid est une estimation, pas une donnée publiée. Il retire de l'EBE 0,26 milliard d'euros en 2020 (tests antigéniques et distribution de masques, Cour des comptes) et 1,5 milliard par an en 2021 et 2022 (« plus de 3 milliards » de rémunérations Covid sur les deux années selon l'Insee, répartis ici à parts égales). Les coûts liés à ces missions ne sont pas déduits : la correction est donc un maximum, et l'EBE hors Covid réel se situe entre les deux courbes.</li>
 <li>Le total laboratoires additionne la ville (métropole) et l'hôpital ; il n'inclut pas les ventes aux officines d'outre-mer, soit environ 0,5 milliard d'euros par an.</li>
 </ol>
 </section>
@@ -110,8 +126,9 @@ main{max-width:1320px}
 <li>Laboratoires, 2015-2021 : <a href="https://www.leem.org/sites/default/files/2023-02/BilanEco2022.pdf">Leem, bilan économique 2022</a>, d'après Gers.</li>
 <li>Laboratoires, 2022-2023 et reversements : <a href="https://leem.org/sites/default/files/2025-03/Bilan%20Eco%202024.pdf">Leem, bilan économique 2024</a>.</li>
 <li>Laboratoires, 2024 (provisoire) et chiffre d'affaires régulé net : <a href="https://www.leem.org/sites/default/files/2026-05/Bilan%20Eco%202025_0.pdf">Leem, bilan économique 2025</a>.</li>
-<li>Officines et EBE des deux secteurs : Eurostat, statistiques structurelles d'entreprises (tables sbs_na_dt_r2, sbs_na_ind_r2 et sbs_ovw_act), NACE 47.73 et 21, données Insee Ésane.</li>
+<li>Officines (chiffre d'affaires, marge commerciale, charges de personnel) et EBE des deux secteurs : Eurostat, statistiques structurelles d'entreprises (tables sbs_na_dt_r2, sbs_na_ind_r2 et sbs_ovw_act), NACE 47.73 et 21, données Insee Ésane.</li>
 <li>Formes juridiques des officines : <a href="https://www.insee.fr/fr/statistiques/8341260">Insee Première n° 2036</a>. Taux d'exportation : <a href="https://www.insee.fr/fr/statistiques/2015429">Insee, ratios de l'industrie 2023</a>.</li>
+<li>Rémunérations Covid : <a href="https://www.insee.fr/fr/statistiques/8341260">Insee Première n° 2036</a> (2021-2022) ; <a href="https://www.vie-publique.fr/files/rapport/pdf/281413.pdf">Cour des comptes, Les dépenses publiques pendant la crise</a> (2020).</li>
 <li>Données consultées le 22 décembre 2026. Valeurs arrondies à 0,1 milliard d'euros.</li>
 </ul>
 </section>
@@ -132,10 +149,12 @@ ln:{n:'Laboratoires, CA régulé net',p:6,lab:1,d:[null,null,null,null,23750,228
 le:{n:'Industrie, EBE du secteur',p:4,lab:1,d:[3178,4090,4076,3897,4145,4404,4567,8220,7866,8634]},
 oc:{n:'Officines, CA',p:5,lab:0,d:[37144,37926,38178,38431,38761,38657,43379,46590,47173,49463]},
 om:{n:'Officines, marge commerciale',p:1,lab:0,d:[10886,10672,10811,10942,10644,10317,11521,12091,11395,11700]},
-oe:{n:'Officines, EBE',p:7,lab:0,d:[3300,3131,3327,3233,2925,2908,4513,4468,3042,3223]}
+oe:{n:'Officines, EBE',p:7,lab:0,d:[3300,3131,3327,3233,2925,2908,4513,4468,3042,3223]},
+op:{n:'Officines, charges de personnel',p:8,lab:0,d:[5860,5943,6068,6171,6164,6078,6821,7342,7526,7615]},
+ox:{n:'Officines, EBE hors Covid (estimation)',p:7,lab:0,dash:[9,3,2,3],d:[3300,3131,3327,3233,2925,2650,3013,2968,3042,3223]}
 };
-var LIGHT=['#257de0','#f47230','#00a383','#c98a00','#d9508a','#008a17','#6a4ce2','#d93b3c'];
-var DARK=['#4a9bf0','#f0803f','#1fc2a0','#e0a51e','#ee7fac','#35c24b','#a596f3','#f07172'];
+var LIGHT=['#257de0','#f47230','#00a383','#c98a00','#d9508a','#008a17','#6a4ce2','#d93b3c','#6b7480'];
+var DARK=['#4a9bf0','#f0803f','#1fc2a0','#e0a51e','#ee7fac','#35c24b','#a596f3','#f07172','#a9b2bc'];
 var mode='val',chart=null;
 function f1(v){return v.toFixed(1).replace('.',',');}
 function css(name){return getComputedStyle(root).getPropertyValue(name).trim();}
@@ -147,13 +166,16 @@ var b=0;
 keys.forEach(function(k){var i=S[k].d.findIndex(function(v){return v!==null;});if(i>b)b=i;});
 var ds=keys.map(function(k){var s=S[k],c=P[s.p];
 var data=s.d.map(function(v,i){if(v===null)return null;if(mode==='val')return Math.round(v/100)/10;return i<b?null:Math.round(v/s.d[b]*1000)/10;});
-return {label:s.n,data:data,borderColor:c,backgroundColor:c,borderWidth:2.5,borderDash:s.lab?[]:[2,3],pointStyle:s.lab?'circle':'rectRot',pointRadius:s.lab?3:4,pointHoverRadius:6,pointBorderColor:css('--panel'),pointBorderWidth:1.5,tension:0};});
+return {label:s.n,data:data,borderColor:c,backgroundColor:c,borderWidth:2.5,borderDash:s.dash||(s.lab?[]:[2,3]),pointStyle:s.lab?'circle':(s.dash?'triangle':'rectRot'),pointRadius:s.lab?3:4,pointHoverRadius:6,pointBorderColor:css('--panel'),pointBorderWidth:1.5,tension:0};});
 var st=document.getElementById('status');
 if(!keys.length){st.textContent='Cochez au moins une série.';}
 else{st.textContent=ds.map(function(d){var v=d.data.filter(function(x){return x!==null;});return d.label+' : '+f1(v[0])+' → '+f1(v[v.length-1]);}).join(' · ')+(mode==='val'?' (milliards d\'euros)':' (base 100 en '+Y[b]+')');}
 document.getElementById('chart').setAttribute('aria-label','Courbes 2015 à 2024, en '+(mode==='val'?'milliards d\'euros':'indice base 100 en '+Y[b])+'. '+st.textContent);
 var ink=css('--muted'),grid=css('--line');
-var cfg={type:'line',data:{labels:Y,datasets:ds},options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},
+var band={id:'covid',beforeDatasetsDraw:function(c){var x=c.scales.x,a=c.chartArea,ctx=c.ctx,step=x.getPixelForValue(1)-x.getPixelForValue(0);
+var x0=x.getPixelForValue(5)-step/2,x1=x.getPixelForValue(7)+step/2;ctx.save();ctx.fillStyle=isDark()?'rgba(255,255,255,0.06)':'rgba(20,30,45,0.06)';ctx.fillRect(x0,a.top,x1-x0,a.bottom-a.top);
+ctx.fillStyle=ink;ctx.font='12px "IBM Plex Sans", sans-serif';ctx.textAlign='center';ctx.fillText('Années Covid',(x0+x1)/2,a.top+15);ctx.restore();}};
+var cfg={type:'line',plugins:[band],data:{labels:Y,datasets:ds},options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},
 plugins:{legend:{display:false},tooltip:{callbacks:{label:function(c){return c.dataset.label+' : '+f1(c.parsed.y)+(mode==='val'?' Md€':'');}}}},
 scales:{x:{grid:{display:false},border:{color:grid},ticks:{color:ink,maxRotation:0,autoSkip:false,font:{family:'IBM Plex Sans'}}},
 y:{beginAtZero:mode==='val',grid:{color:grid},border:{display:false},ticks:{color:ink,font:{family:'IBM Plex Sans'},callback:function(v){return mode==='val'?v+' Md€':v;}}}}}};
@@ -164,6 +186,9 @@ function setMode(m){mode=m;document.getElementById('mVal').setAttribute('aria-pr
 document.querySelectorAll('input[data-k]').forEach(function(i){i.addEventListener('change',build);});
 document.getElementById('mVal').addEventListener('click',function(){setMode('val');});
 document.getElementById('mIdx').addEventListener('click',function(){setMode('idx');});
+function preset(keys,m){document.querySelectorAll('input[data-k]').forEach(function(i){i.checked=keys.indexOf(i.dataset.k)>=0;});setMode(m);}
+document.getElementById('p1').addEventListener('click',function(){preset(['lt','om','ox'],'val');});
+document.getElementById('p2').addEventListener('click',function(){preset(['om','op','oe','ox'],'idx');});
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',build);
 new MutationObserver(build).observe(root,{attributes:true,attributeFilter:['data-theme']});
 if(window.Chart){build();}else{document.getElementById('status').textContent='Le graphique n\'a pas pu se charger. Rechargez la page.';}
