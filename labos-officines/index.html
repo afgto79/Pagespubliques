@@ -114,7 +114,8 @@ main{max-width:1320px}
 <li>La marge commerciale est une marge brute : ventes de marchandises moins leur coût d'achat. L'EBE est ce qui reste après les charges externes et les charges de personnel, avant amortissements, intérêts d'emprunt et impôts. Aucune des deux n'est un résultat net.</li>
 <li>Les charges de personnel regroupent les salaires et les cotisations sociales des salariés. Elles n'incluent pas la rémunération des titulaires non salariés. Aucune série publique ne détaille l'énergie ou les loyers pour les officines.</li>
 <li>L'EBE hors Covid est une estimation, pas une donnée publiée. Il retire de l'EBE 0,26 milliard d'euros en 2020 (tests antigéniques et distribution de masques, Cour des comptes) et 1,5 milliard par an en 2021 et 2022 (« plus de 3 milliards » de rémunérations Covid sur les deux années selon l'Insee, répartis ici à parts égales). Les coûts liés à ces missions ne sont pas déduits : la correction est donc un maximum, et l'EBE hors Covid réel se situe entre les deux courbes.</li>
-<li>Le total laboratoires additionne la ville (métropole) et l'hôpital ; il n'inclut pas les ventes aux officines d'outre-mer, soit environ 0,5 milliard d'euros par an.</li>
+<li>Tous les montants sont hors taxes. Le chiffre d'affaires des laboratoires est au prix fabricant, donc sans la marge des grossistes ni celle des officines ; celui des officines est leur chiffre d'affaires hors TVA, tous produits confondus.</li>
+<li>Le total laboratoires est un minimum. Il additionne la ville (métropole) et l'hôpital hors médicaments financés dans les tarifs de séjour. Il n'inclut ni ces derniers (environ 2,6 milliards d'euros en 2024 pour les hôpitaux publics selon la DREES), ni les ventes aux officines d'outre-mer (environ 0,5 milliard), ni l'export.</li>
 </ol>
 </section>
 
@@ -125,7 +126,8 @@ main{max-width:1320px}
 <ul>
 <li>Laboratoires, 2015-2021 : <a href="https://www.leem.org/sites/default/files/2023-02/BilanEco2022.pdf">Leem, bilan économique 2022</a>, d'après Gers.</li>
 <li>Laboratoires, 2022-2023 et reversements : <a href="https://leem.org/sites/default/files/2025-03/Bilan%20Eco%202024.pdf">Leem, bilan économique 2024</a>.</li>
-<li>Laboratoires, 2024 (provisoire) et chiffre d'affaires régulé net : <a href="https://www.leem.org/sites/default/files/2026-05/Bilan%20Eco%202025_0.pdf">Leem, bilan économique 2025</a>.</li>
+<li>Ville 2015-2024, recoupement : <a href="https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/CNS%20-%20Fiche%2015%20-%20La%20structure%20des%20ventes%20de%20m%C3%A9dicaments%20aux%20officines.pdf">DREES, Les dépenses de santé en 2024, fiche 15</a>, d'après Gers. Valeur 2024 de la ville tirée de cette source.</li>
+<li>Hôpital 2024 (provisoire) et chiffre d'affaires régulé net : <a href="https://www.leem.org/sites/default/files/2026-05/Bilan%20Eco%202025_0.pdf">Leem, bilan économique 2025</a>.</li>
 <li>Officines (chiffre d'affaires, marge commerciale, charges de personnel) et EBE des deux secteurs : Eurostat, statistiques structurelles d'entreprises (tables sbs_na_dt_r2, sbs_na_ind_r2 et sbs_ovw_act), NACE 47.73 et 21, données Insee Ésane.</li>
 <li>Formes juridiques des officines : <a href="https://www.insee.fr/fr/statistiques/8341260">Insee Première n° 2036</a>. Taux d'exportation : <a href="https://www.insee.fr/fr/statistiques/2015429">Insee, ratios de l'industrie 2023</a>.</li>
 <li>Rémunérations Covid : <a href="https://www.insee.fr/fr/statistiques/8341260">Insee Première n° 2036</a> (2021-2022) ; <a href="https://www.vie-publique.fr/files/rapport/pdf/281413.pdf">Cour des comptes, Les dépenses publiques pendant la crise</a> (2020).</li>
@@ -142,8 +144,8 @@ function isDark(){var t=root.getAttribute('data-theme');return t?t==='dark':matc
 var Y=[2015,2016,2017,2018,2019,2020,2021,2022,2023,2024];
 // Values in millions of euros. p = palette slot.
 var S={
-lt:{n:'Laboratoires, CA total France',p:0,lab:1,d:[27447,28162,28222,28719,29433,30064,31410,34204,37578,40600]},
-lv:{n:'Laboratoires, CA ville',p:2,lab:1,d:[20033,20062,20122,20638,21033,21152,22989,25128,27017,29300]},
+lt:{n:'Laboratoires, CA total France',p:0,lab:1,d:[27447,28162,28222,28719,29433,30064,31410,34204,37578,39900]},
+lv:{n:'Laboratoires, CA ville',p:2,lab:1,d:[20033,20062,20122,20638,21033,21152,22989,25128,27017,28600]},
 lh:{n:'Laboratoires, CA hôpital',p:3,lab:1,d:[7414,8100,8100,8081,8400,8912,8421,9076,10561,11300]},
 ln:{n:'Laboratoires, CA régulé net',p:6,lab:1,d:[null,null,null,null,23750,22880,24481,25380,26180,27748]},
 le:{n:'Industrie, EBE du secteur',p:4,lab:1,d:[3178,4090,4076,3897,4145,4404,4567,8220,7866,8634]},
