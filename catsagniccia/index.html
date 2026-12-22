@@ -440,7 +440,7 @@ const MDH=(id,i)=>(MEDD.MED[id]||[]).filter(m=>m[0]===i).length*175;
 const RBAR=id=>{const L=MEDD.BAR[id];if(!L)return '';return `<div class="rbar" aria-label="Barrette des décorations">${L.map(k=>`<span class="rb" title="${MEDD.RN[k]}">${MEDD.RB[k]}</span>`).join('')}<small>Rubans redessinés, ordre de port usuel</small></div>`};
 /*MED-END*/
 /*PHO-START*/
-const PHO={"francis": [["ph_francis-chien", "Francis avec un chien ; lieu et date non identifiés", 1], ["ph_francis-hanoi", "Francis, à droite, en uniforme kaki, dans une rue de Hanoï ; date non identifiée", 0]]};
+const PHO={"francis": [["ph_francis-chien", "Francis avec un chien ; lieu et date non identifiés", 1], ["ph_francis-hanoi", "Francis, à droite, en uniforme, dans une rue de Hanoï ; date non identifiée", 0]]};
 const PHCR='collection familiale';
 const PHP=id=>{const m=(PHO[id]||[]).find(x=>x[2]);if(!m)return '';const a=m[1].replace(/"/g,'&quot;');return `<button class="zoom ptr" data-src="${m[0]}" data-cap="${a}. Source : ${PHCR}"><img src="${img(m[0])}" alt="${a}"></button>`};
 const PHS=id=>{const L=PHO[id]||[];if(!L.length)return '';return `<div class="band"><div class="in"><h2>${L.length>1?'Photographies':'Photographie'}</h2><div class="pho">${L.map(m=>fig(m[0],m[1],PHCR)).join('')}</div><p class="noloc">Retouche légère : cadrage, lumière et taches. Les visages n'ont pas été redessinés.</p></div></div>`};
