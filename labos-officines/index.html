@@ -68,6 +68,16 @@ legend{font-weight:600;font-size:14px;padding:0 6px}
 .canvas-wrap{position:relative;width:100%;height:400px}
 .cap{margin:10px 0 0;font-size:13px;color:var(--muted)}
 </style>
+<style>
+.split{display:flex;flex-direction:column;gap:24px}
+@media (min-width:1024px){
+main{max-width:1320px}
+.split{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);align-items:start;gap:28px}
+.split .canvas-wrap{height:460px}
+.split .notes ol{font-size:14.5px;max-width:none}
+}
+</style>
+<div class="split">
 <section class="chart">
 <p id="status" aria-live="polite" aria-atomic="true"></p>
 <div class="canvas-wrap"><canvas id="chart" role="img" aria-label="Courbes des séries sélectionnées, 2015 à 2024"></canvas></div>
@@ -91,6 +101,8 @@ legend{font-weight:600;font-size:14px;padding:0 6px}
 <li>Le total laboratoires additionne la ville (métropole) et l'hôpital ; il n'inclut pas les ventes aux officines d'outre-mer, soit environ 0,5 milliard d'euros par an.</li>
 </ol>
 </section>
+
+</div>
 
 <section class="src">
 <h2>Sources</h2>
