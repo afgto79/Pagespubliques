@@ -473,7 +473,7 @@ app.innerHTML=home+P.map(viewP).join('')+repView+glossary;
 let GEO=null;const maps={};
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const cited=new Set(['Petreto-Bicchisano','Sainte-Lucie-de-Tallano','Olmiccia','San-Damiano',"San-Gavino-d'Ampugnani",'Arbellara','Olmeto','Ajaccio','Bastia','Sartène','Bonifacio','Pruno','Canari','Corte']);
-const geoP=fetch('geo.json').then(r=>r.json()).then(g=>GEO=g).catch(()=>null);
+const geoP=fetch('geo.json?v=20261222-monde').then(r=>r.json()).then(g=>GEO=g).catch(()=>null);
 function build(id,ps){
  if(maps[id]||!window.L)return maps[id];
  const el=document.getElementById('map-'+id);if(!el)return;
