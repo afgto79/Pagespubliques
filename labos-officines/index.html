@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratoires et officines, 2015-2024</title>
+<meta name="description" content="Chiffre d'affaires des laboratoires sur le marché français et marge des pharmacies d'officine, 2015-2024. Graphique interactif et sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* Layout: one reading column, controls above a single chart, notes and sources below. */
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#16202b;--muted:#5a6672;--line:#d9dee4;--accent:#1f5fa8;
+--display:"Source Serif 4",Georgia,serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161b;--panel:#1a2027;--ink:#e8ecf0;--muted:#9aa5b1;--line:#2c343d;--accent:#6fa8e6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161b;--panel:#1a2027;--ink:#e8ecf0;--muted:#9aa5b1;--line:#2c343d;--accent:#6fa8e6;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+main{max-width:920px;margin:0 auto;padding:32px 20px 56px;display:flex;flex-direction:column;gap:24px}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+header h1{font-family:var(--display);font-weight:600;font-size:clamp(26px,4vw,36px);line-height:1.15;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;color:var(--muted);max-width:68ch}
+</style>
+<header>
+<h1>Laboratoires et officines : dix ans de chiffre d'affaires et de marge en France</h1>
+<p>Chiffre d'affaires des laboratoires sur le marché français (ville et hôpital) et chiffre d'affaires, marge commerciale et excédent brut d'exploitation des pharmacies d'officine, de 2015 à 2024. Cochez les séries à comparer.</p>
+</header>
+
+<style>
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+fieldset{margin:0;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px 14px}
+legend{font-weight:600;font-size:14px;padding:0 6px}
+.ck{display:flex;align-items:center;gap:9px;font-size:14px;padding:4px 0;cursor:pointer;color:var(--ink)}
+.ck input{margin:0;width:16px;height:16px;accent-color:var(--accent)}
+.ck svg{flex:none}
+.mode{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:10px;padding-top:12px;font-size:14px;color:var(--muted)}
+.mode button{font:inherit;font-size:14px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.mode button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--panel)}
+</style>
+<section class="controls" aria-label="Choix des séries">
+<fieldset><legend>Laboratoires, marché français</legend>
+<label class="ck"><input type="checkbox" id="s-lt" data-k="lt" checked><svg width="26" height="10" aria-hidden="true"><line data-s="lt" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5"/></svg>CA total, ville + hôpital</label>
+<label class="ck"><input type="checkbox" id="s-lv" data-k="lv"><svg width="26" height="10" aria-hidden="true"><line data-s="lv" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5"/></svg>CA ville (ventes aux officines)</label>
+<label class="ck"><input type="checkbox" id="s-lh" data-k="lh"><svg width="26" height="10" aria-hidden="true"><line data-s="lh" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5"/></svg>CA hôpital</label>
+<label class="ck"><input type="checkbox" id="s-ln" data-k="ln"><svg width="26" height="10" aria-hidden="true"><line data-s="ln" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5"/></svg>CA régulé net de remises (depuis 2019)</label>
+<label class="ck"><input type="checkbox" id="s-le" data-k="le"><svg width="26" height="10" aria-hidden="true"><line data-s="le" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5"/></svg>EBE du secteur industriel (export inclus)</label>
+</fieldset>
+<fieldset><legend>Officines</legend>
+<label class="ck"><input type="checkbox" id="s-oc" data-k="oc"><svg width="26" height="10" aria-hidden="true"><line data-s="oc" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5" stroke-dasharray="2 3"/></svg>CA du réseau</label>
+<label class="ck"><input type="checkbox" id="s-om" data-k="om" checked><svg width="26" height="10" aria-hidden="true"><line data-s="om" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5" stroke-dasharray="2 3"/></svg>Marge commerciale</label>
+<label class="ck"><input type="checkbox" id="s-oe" data-k="oe"><svg width="26" height="10" aria-hidden="true"><line data-s="oe" x1="0" y1="5" x2="26" y2="5" stroke-width="2.5" stroke-dasharray="2 3"/></svg>Excédent brut d'exploitation (EBE)</label>
+<div class="mode"><span>Affichage</span>
+<button type="button" id="mVal" aria-pressed="true">Milliards d'euros</button>
+<button type="button" id="mIdx" aria-pressed="false">Indice base 100</button></div>
+</fieldset>
+</section>
+
+<style>
+.chart{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 16px 12px}
+#status{margin:0 0 10px;font-size:14px;color:var(--muted);min-height:22px;font-variant-numeric:tabular-nums}
+.canvas-wrap{position:relative;width:100%;height:400px}
+.cap{margin:10px 0 0;font-size:13px;color:var(--muted)}
+</style>
+<section class="chart">
+<p id="status" aria-live="polite" aria-atomic="true"></p>
+<div class="canvas-wrap"><canvas id="chart" role="img" aria-label="Courbes des séries sélectionnées, 2015 à 2024"></canvas></div>
+<p class="cap">Trait plein : laboratoires. Pointillé : officines. Les valeurs 2024 des laboratoires sont provisoires. Ruptures de série statistique en 2015, 2017 et 2021 pour les données Eurostat ; changement de méthode du marché hospitalier en 2021.</p>
+</section>
+
+<style>
+.notes h2,.src h2{font-family:var(--display);font-weight:600;font-size:22px;margin:0 0 10px}
+.notes ol,.src ul{margin:0;padding-left:22px;max-width:72ch;display:flex;flex-direction:column;gap:8px}
+.src{font-size:14px;color:var(--muted)}
+.src li{overflow-wrap:anywhere}
+</style>
+<section class="notes">
+<h2>À lire avant de citer ces chiffres</h2>
+<ol>
+<li>Un chiffre d'affaires n'est pas une marge. Les courbes comparent des dynamiques, pas des rentabilités.</li>
+<li>Le chiffre d'affaires des laboratoires est exprimé au prix fabricant hors taxes, avant remises. La série « net de remises » déduit les remises conventionnelles et la clause de sauvegarde ; elle ne couvre que le marché régulé et commence en 2019.</li>
+<li>La marge des laboratoires sur leurs seules ventes en France n'est publiée par aucune source. L'EBE proposé ici est celui de l'industrie pharmaceutique implantée en France, toutes ventes confondues, dont environ 72 % à l'export en 2023. Il exclut les filiales commerciales de groupes étrangers.</li>
+<li>La marge commerciale des officines porte sur les ventes de marchandises. La source ne précise pas le traitement des honoraires de dispensation.</li>
+<li>L'EBE des officines est tiré vers le bas par le passage en société d'exercice libéral (34,6 % des officines en 2015, 61,6 % en 2022), la rémunération du titulaire devenant alors une charge.</li>
+<li>Le total laboratoires additionne la ville (métropole) et l'hôpital ; il n'inclut pas les ventes aux officines d'outre-mer, soit environ 0,5 milliard d'euros par an.</li>
+</ol>
+</section>
+
+<section class="src">
+<h2>Sources</h2>
+<ul>
+<li>Laboratoires, 2015-2021 : <a href="https://www.leem.org/sites/default/files/2023-02/BilanEco2022.pdf">Leem, bilan économique 2022</a>, d'après Gers.</li>
+<li>Laboratoires, 2022-2023 et reversements : <a href="https://leem.org/sites/default/files/2025-03/Bilan%20Eco%202024.pdf">Leem, bilan économique 2024</a>.</li>
+<li>Laboratoires, 2024 (provisoire) et chiffre d'affaires régulé net : <a href="https://www.leem.org/sites/default/files/2026-05/Bilan%20Eco%202025_0.pdf">Leem, bilan économique 2025</a>.</li>
+<li>Officines et EBE des deux secteurs : Eurostat, statistiques structurelles d'entreprises (tables sbs_na_dt_r2, sbs_na_ind_r2 et sbs_ovw_act), NACE 47.73 et 21, données Insee Ésane.</li>
+<li>Formes juridiques des officines : <a href="https://www.insee.fr/fr/statistiques/8341260">Insee Première n° 2036</a>. Taux d'exportation : <a href="https://www.insee.fr/fr/statistiques/2015429">Insee, ratios de l'industrie 2023</a>.</li>
+<li>Données consultées le 22 décembre 2026. Valeurs arrondies à 0,1 milliard d'euros.</li>
+</ul>
+</section>
+
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+(function(){
+var root=document.documentElement;
+function isDark(){var t=root.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;}
+var Y=[2015,2016,2017,2018,2019,2020,2021,2022,2023,2024];
+// Values in millions of euros. p = palette slot.
+var S={
+lt:{n:'Laboratoires, CA total France',p:0,lab:1,d:[27447,28162,28222,28719,29433,30064,31410,34204,37578,40600]},
+lv:{n:'Laboratoires, CA ville',p:2,lab:1,d:[20033,20062,20122,20638,21033,21152,22989,25128,27017,29300]},
+lh:{n:'Laboratoires, CA hôpital',p:3,lab:1,d:[7414,8100,8100,8081,8400,8912,8421,9076,10561,11300]},
+ln:{n:'Laboratoires, CA régulé net',p:6,lab:1,d:[null,null,null,null,23750,22880,24481,25380,26180,27748]},
+le:{n:'Industrie, EBE du secteur',p:4,lab:1,d:[3178,4090,4076,3897,4145,4404,4567,8220,7866,8634]},
+oc:{n:'Officines, CA',p:5,lab:0,d:[37144,37926,38178,38431,38761,38657,43379,46590,47173,49463]},
+om:{n:'Officines, marge commerciale',p:1,lab:0,d:[10886,10672,10811,10942,10644,10317,11521,12091,11395,11700]},
+oe:{n:'Officines, EBE',p:7,lab:0,d:[3300,3131,3327,3233,2925,2908,4513,4468,3042,3223]}
+};
+var LIGHT=['#257de0','#f47230','#00a383','#c98a00','#d9508a','#008a17','#6a4ce2','#d93b3c'];
+var DARK=['#4a9bf0','#f0803f','#1fc2a0','#e0a51e','#ee7fac','#35c24b','#a596f3','#f07172'];
+var mode='val',chart=null;
+function f1(v){return v.toFixed(1).replace('.',',');}
+function css(name){return getComputedStyle(root).getPropertyValue(name).trim();}
+function build(){
+var P=isDark()?DARK:LIGHT;
+document.querySelectorAll('line[data-s]').forEach(function(l){l.setAttribute('stroke',P[S[l.dataset.s].p]);});
+var keys=[].slice.call(document.querySelectorAll('input[data-k]')).filter(function(i){return i.checked;}).map(function(i){return i.dataset.k;});
+var b=0;
+keys.forEach(function(k){var i=S[k].d.findIndex(function(v){return v!==null;});if(i>b)b=i;});
+var ds=keys.map(function(k){var s=S[k],c=P[s.p];
+var data=s.d.map(function(v,i){if(v===null)return null;if(mode==='val')return Math.round(v/100)/10;return i<b?null:Math.round(v/s.d[b]*1000)/10;});
+return {label:s.n,data:data,borderColor:c,backgroundColor:c,borderWidth:2.5,borderDash:s.lab?[]:[2,3],pointStyle:s.lab?'circle':'rectRot',pointRadius:s.lab?3:4,pointHoverRadius:6,pointBorderColor:css('--panel'),pointBorderWidth:1.5,tension:0};});
+var st=document.getElementById('status');
+if(!keys.length){st.textContent='Cochez au moins une série.';}
+else{st.textContent=ds.map(function(d){var v=d.data.filter(function(x){return x!==null;});return d.label+' : '+f1(v[0])+' → '+f1(v[v.length-1]);}).join(' · ')+(mode==='val'?' (milliards d\'euros)':' (base 100 en '+Y[b]+')');}
+document.getElementById('chart').setAttribute('aria-label','Courbes 2015 à 2024, en '+(mode==='val'?'milliards d\'euros':'indice base 100 en '+Y[b])+'. '+st.textContent);
+var ink=css('--muted'),grid=css('--line');
+var cfg={type:'line',data:{labels:Y,datasets:ds},options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:'index',intersect:false},
+plugins:{legend:{display:false},tooltip:{callbacks:{label:function(c){return c.dataset.label+' : '+f1(c.parsed.y)+(mode==='val'?' Md€':'');}}}},
+scales:{x:{grid:{display:false},border:{color:grid},ticks:{color:ink,maxRotation:0,autoSkip:false,font:{family:'IBM Plex Sans'}}},
+y:{beginAtZero:mode==='val',grid:{color:grid},border:{display:false},ticks:{color:ink,font:{family:'IBM Plex Sans'},callback:function(v){return mode==='val'?v+' Md€':v;}}}}}};
+if(chart)chart.destroy();
+chart=new Chart(document.getElementById('chart'),cfg);
+}
+function setMode(m){mode=m;document.getElementById('mVal').setAttribute('aria-pressed',String(m==='val'));document.getElementById('mIdx').setAttribute('aria-pressed',String(m==='idx'));build();}
+document.querySelectorAll('input[data-k]').forEach(function(i){i.addEventListener('change',build);});
+document.getElementById('mVal').addEventListener('click',function(){setMode('val');});
+document.getElementById('mIdx').addEventListener('click',function(){setMode('idx');});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',build);
+new MutationObserver(build).observe(root,{attributes:true,attributeFilter:['data-theme']});
+if(window.Chart){build();}else{document.getElementById('status').textContent='Le graphique n\'a pas pu se charger. Rechargez la page.';}
+})();
+</script>
+</body>
+</html>
