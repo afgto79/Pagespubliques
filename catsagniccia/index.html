@@ -483,6 +483,7 @@ function build(id,ps){
  if(ps.length===1)m.setView([ps[0].la,ps[0].lo],10);else m.fitBounds(b.pad(.25),{maxZoom:11});
  if(GEO){
   L.geoJSON(GEO.land,{style:{stroke:false,fillColor:'#f1ede3',fillOpacity:1},interactive:false}).addTo(m);
+  if(GEO.landw){L.geoJSON(GEO.landw,{style:{color:'#f1ede3',weight:1.2,fillColor:'#f1ede3',fillOpacity:1},interactive:false}).addTo(m);L.geoJSON(GEO.coastw,{style:{color:'#8a8370',weight:.8,fill:false},interactive:false}).addTo(m);L.geoJSON(GEO.bordw,{style:{color:'#9a8f78',weight:1,dashArray:'4 3'},interactive:false}).addTo(m);}
   L.geoJSON(GEO.coast,{style:{color:'#8a8370',weight:.8,fill:false},interactive:false}).addTo(m);
   GEO.borders.forEach(b=>L.geoJSON(b,{style:{color:'#9a8f78',weight:1,dashArray:'4 3'},interactive:false}).addTo(m));
   L.geoJSON(GEO.communes,{style:f=>({color:'#b5ab95',weight:.6,fillColor:cited.has(f.properties.n)?'#f3c9c4':'#f1ede3',fillOpacity:1}),onEachFeature:(f,l)=>l.bindTooltip(f.properties.n,{sticky:true})}).addTo(m);
